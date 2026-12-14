@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 290">
+<defs>
+<linearGradient id="a" x2=".8" y2="1"><stop stop-color="#c4f7ff"/><stop offset=".33" stop-color="#72cdff"/><stop offset=".72" stop-color="#398aff"/><stop offset="1" stop-color="#1548fe"/></linearGradient>
+<linearGradient id="b"><stop stop-color="#8adfff"/><stop offset=".23" stop-color="#3988ff"/><stop offset=".48" stop-color="#2366fe"/><stop offset=".51" stop-color="#88cdff"/><stop offset=".61" stop-color="#3d81ff"/><stop offset="1" stop-color="#0539df"/></linearGradient>
+<linearGradient id="c" x2=".9" y2=".7"><stop stop-color="white"/><stop offset=".7" stop-color="#fff" stop-opacity=".03"/><stop offset="1" stop-color="white" stop-opacity=".7"/></linearGradient>
+<pattern id="grid" width="64" height="32" patternUnits="userSpaceOnUse"><path d="M0 0L64 32M0 32L64 0" stroke="#508bf7" opacity=".16" stroke-width=".8"/><circle cx="32" cy="16" r="1" fill="#6aaaff" opacity=".55"/></pattern>
+<radialGradient id="fade"><stop offset=".23" stop-color="white"/><stop offset="1"/></radialGradient>
+<mask id="m"><ellipse cx="300" cy="145" rx="305" ry="198" fill="url(#fade)"/></mask>
+<filter id="blur" x="-.5" y="-.7" width="2" height="2.4"><feGaussianBlur stdDeviation="13"/></filter>
+<path id="tile" d="M-120 -7L-16 -61Q0 -69 16 -61L120 -7Q133 0 120 7L16 61Q0 69 -16 61L-120 7Q-133 0 -120 -7Z"/>
+<g id="plate"><path d="M-126 0V10Q-126 15 -120 18L-16 72Q0 80 16 72L120 18Q126 15 126 10V0" fill="url(#b)" stroke="#2464ff"/>
+<use xlink:href="#tile" fill="url(#a)" stroke="white" stroke-width="1.6"/><use xlink:href="#tile" transform="scale(.94)" fill="none" stroke="#fff" opacity=".48"/>
+<path d="M-119 -6L-17 -59Q0 -67 17 -59L89 -22L-69 32L-119 6Q-130 0 -119 -6Z" fill="url(#c)" opacity=".48"/></g>
+<g id="cube" stroke="#fff" stroke-width=".6"><path d="M-13 -7L0 -14L13 -7L0 0Z" fill="#a3e3ff"/><path d="M-13 -7V8L0 15V0Z" fill="#529ffd"/><path d="M0 0V15L13 8V-7Z" fill="#2565fb"/></g>
+</defs>
+<rect width="600" height="290" fill="url(#grid)" mask="url(#m)"/>
+<g fill="none" stroke="#76adff" stroke-width="1"><path d="M50 110L142 156H218M117 223L203 180H270M332 108H411L514 56M346 169H435L521 212M130 55L229 104H276"/><path stroke-dasharray="3 4" d="M86 181H150L270 121M349 140H478L565 96M343 216L427 258"/></g>
+<g fill="#4389ff"><circle cx="50" cy="110" r="3"/><circle cx="117" cy="223" r="4"/><circle cx="514" cy="56" r="4"/><circle cx="521" cy="212" r="3"/><circle cx="130" cy="55" r="3"/></g>
+<g transform="translate(300 179)"><use xlink:href="#tile" transform="translate(0 21)" fill="#2469ff" filter="url(#blur)" opacity=".46"/>
+<use xlink:href="#plate" opacity=".47"/><use xlink:href="#plate" y="-29" opacity=".72"/><use xlink:href="#plate" y="-59" opacity=".85"/><use xlink:href="#plate" y="-89"/>
+<g transform="matrix(.87 .45 -.87 .45 0 -89)" fill="white"><path fill-rule="evenodd" d="M-55 35L-30 -35H-8L18 35H-2L-6 20H-32L-36 35ZM-27 5H-11L-19 -19Z"/><path d="M24 -35H43V35H24Z"/></g></g>
+<use xlink:href="#cube" x="148" y="123"/><use xlink:href="#cube" transform="translate(463 97) scale(1.25)"/><use xlink:href="#cube" transform="translate(422 216) scale(.7)"/><use xlink:href="#cube" transform="translate(212 42) scale(.5)"/>
+</svg>
