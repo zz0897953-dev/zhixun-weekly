@@ -5,7 +5,7 @@ try{favorites=JSON.parse(localStorage.getItem('zx.saved.v1'))||{}}catch{}
 const icon=id=>'<svg class="icon"><use href="#'+id+'"/></svg>'
 const md=s=>s.slice(5,10).replace('-','.')
 const info=a=>'<div class="meta"><span class="tag t'+cats.indexOf(a.category)+'">'+esc(a.category)+'</span>'+esc(a.source)+'<i></i>'+esc(a.date.slice(0,10))+'</div>'
-const link=a=>/^https:\/\/(blog\.google|huggingface\.co)\//.test(a.url)?'<a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">查看原文</a>':''
+const link=a=>'<a href="article.html?id='+encodeURIComponent(a.id)+'">阅读全文</a>'
 const data=()=>({...favorites,...Object.fromEntries(issue.items.map(a=>[a.id,a]))})
 function render(){
  const q=$('input').value.trim().toLowerCase()
@@ -45,5 +45,9 @@ $('#period').textContent=issue.updated.slice(0,4)+' / '+md(start)+' — '+md(iss
 let stale=Date.now()-now>7*86400000
 $('#time').textContent=(stale?'往期周报 · ':'更新于 ')+issue.updated.slice(0,16).replace('T',' ')
 $('#time').classList.toggle('old',stale)
+const params=new URLSearchParams(location.search)
+const qp=params.get('q');if(qp)$('input').value=qp
+if(params.get('view')==='saved')only=true
 render()
+if(params.get('view')==='about')show()
 

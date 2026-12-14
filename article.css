@@ -1,0 +1,62 @@
+/* 详情页补充样式。沿用 style.css 的配色、字体与变量，保持网站整体风格。 */
+.bar{gap:48px}
+.site-search{margin-left:auto;gap:8px;border-bottom:1px solid #aebac2;padding:8px 0;width:224px;color:var(--muted)}
+.site-search:focus-within{border-color:var(--blue)}
+.site-search input{width:100%;min-width:0;outline:0;font-size:14px}
+.site-search input::placeholder{color:var(--muted)}
+nav a{display:flex;align-items:center;color:var(--secondary);white-space:nowrap;text-decoration:none;font-size:15px}
+nav a:hover{color:var(--blue);text-decoration:none}
+nav a.on{color:var(--blue)}
+nav a.on:after{content:"";position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--blue)}
+nav a{position:relative}
+
+.detail-back{display:inline-block;margin:32px 0 8px;font-size:14px;color:var(--blue)}
+.detail-back:hover{text-decoration:underline;text-underline-offset:4px}
+.detail-head{border-bottom:1px solid var(--line);padding:16px 0 40px}
+.detail-head .meta{padding-right:0}
+.detail-head h1{font-family:"Songti SC","SimSun",serif;font-size:40px;font-weight:700;line-height:1.45;margin:20px 0 24px;text-wrap:balance}
+.detail-cover{display:block;width:min(600px,100%);height:auto;border-radius:12px}
+.detail-body{max-width:760px;padding:36px 0 24px}
+.detail-body h2{font-family:"Songti SC","SimSun",serif;font-size:24px;line-height:1.6;margin:40px 0 12px;font-weight:700}
+.detail-body h2:first-child{margin-top:0}
+.detail-body p{font-size:17px;line-height:1.9;margin:16px 0;color:var(--secondary)}
+.detail-body p.lead{font-size:18px;color:var(--ink)}
+.detail-body ul{margin:16px 0;padding-left:24px}
+.detail-body li{font-size:17px;line-height:1.9;margin:8px 0;color:var(--secondary)}
+.detail-body .note{border-left:3px solid var(--blue);background:var(--wash);padding:12px 18px;margin:24px 0;font-size:14px;color:var(--muted);border-radius:0 4px 4px 0}
+.detail-source{margin-top:48px;padding-top:20px;border-top:1px solid var(--line)}
+.detail-source h3{font-size:15px;margin:0 0 8px;color:var(--ink)}
+.detail-source p{font-size:13px;line-height:1.7;color:var(--muted);overflow-wrap:anywhere;margin:6px 0}
+.detail-source .back{margin-top:16px;display:inline-block;color:var(--blue);font-size:14px}
+.detail-error{max-width:760px;margin:64px auto;padding:40px 32px;border:1px solid var(--line);border-radius:12px;background:var(--wash)}
+.detail-error h2{font-family:"Songti SC","SimSun",serif;font-size:26px;margin:0 0 16px}
+.detail-error p{font-size:16px;line-height:1.8;color:var(--secondary);margin:12px 0}
+.detail-error a{display:inline-block;margin-top:16px;color:var(--blue)}
+footer{max-width:1088px;margin:48px auto 32px;padding-inline:32px;color:var(--muted);font-size:13px}
+
+@media(max-width:900px){.bar{gap:24px}}
+@media(max-width:700px){
+ .bar{display:grid;grid-template-columns:1fr auto;gap:0 16px;padding-top:20px}
+ .brand{font-size:22px}.brand svg{width:28px;height:28px}
+ nav{grid-column:1/-1;grid-row:2;gap:28px;height:56px;font-size:14px}
+ .site-search{grid-row:1;grid-column:2;width:152px;font-size:14px}
+ .detail-back{margin:24px 0 4px}
+ .detail-head h1{font-size:30px;line-height:1.5}
+ .detail-cover{width:100%}
+ .detail-body{max-width:100%;padding-top:24px}
+ .detail-body p,.detail-body li{font-size:16px}
+ footer{padding-inline:20px;margin-block:32px 24px;font-size:12px}
+}
+@media(max-width:365px){.bar{grid-template-columns:1fr}.brand{padding-bottom:12px}.site-search{grid-row:2;width:100%;margin:0}nav{grid-row:3;font-size:14px;height:52px}.detail-head h1{font-size:26px}}
+
+/* Detail layout is independent from the home article grid. */
+[hidden]{display:none!important}
+.detail-head{display:block;max-width:760px}
+.detail-head h1{max-width:100%;text-wrap:pretty;overflow-wrap:anywhere}
+.detail-head .detail-disclaimer{font-size:14px;margin:16px 0 0;color:var(--muted)}
+.site-search{display:flex;align-items:center}
+.detail-source a{display:inline-block;min-height:44px;line-height:44px;font-size:15px}
+.detail-body .detail-source .source-url{overflow-wrap:anywhere}
+.detail-body .detail-source p{font-size:14px}
+nav a:focus-visible{outline-offset:4px}
+@media(max-width:365px){.site-search{grid-column:1}}
