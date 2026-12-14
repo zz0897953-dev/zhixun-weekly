@@ -51,33 +51,7 @@ const weeklyLibrary = {
           "date": "2026-12-10T17:18:08+08:00",
           "art": "abstract",
           "eventId": "",
-          "conditionEvidence": {
-            "编程要求": {
-              "value": "使用qvac-fabric-speech.cpp或fast-gpu-asr程序运行模型",
-              "quote": "Both run on phones, laptops and workstations as GGUF (0.6B, 250M-EU-sub) with qvac-fabric-speech.cpp, and on GPUs through NVIDIA NeMo or TensorRT (fast-gpu-asr)."
-            },
-            "安装要求": {
-              "value": "需要下载相关脚本并配置环境，具体步骤未详细说明",
-              "quote": "The GGUF builds run unchanged in the qvac-fabric-speech.cpp engine on CPUs and GPUs."
-            },
-            "费用": {
-              "value": "免费提供用于学术研究和教育目的",
-              "quote": "These models are intended to support researchers and for educational purposes. Licensed under Apache 2.0 license for research and educational purposes."
-            },
-            "语言": {
-              "value": "支持英语、法语等8种欧洲语言的识别",
-              "quote": "TranscribePsy2-0.6B covers the same 25 European languages as Parakeet-TDT-0.6B-v3: Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish and Ukrainian."
-            },
-            "地区": {
-              "value": "原文未明确说明使用地区限制",
-              "quote": "原文未明确说明使用地区"
-            }
-          },
           "glossarySources": {},
-          "review": {
-            "status": "checked_by_model",
-            "issues": []
-          },
           "detail": {
             "status": "ok",
             "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -110,8 +84,7 @@ const weeklyLibrary = {
                 "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
               }
             ]
-          },
-          "categoryMethod": "title_rules"
+          }
         },
         {
           "title": "谷歌搜索Live新增视觉响应功能",
@@ -158,34 +131,8 @@ const weeklyLibrary = {
           "date": "2026-12-11T01:00:00+08:00",
           "art": "abstract",
           "eventId": "",
-          "conditionEvidence": {
-            "编程要求": {
-              "value": "无需特定的编程知识。",
-              "quote": "谷歌表示这项服务对用户来说非常直观，不需要额外的编程技能即可使用。"
-            },
-            "安装要求": {
-              "value": "需要在Android或iOS设备上安装最新版Google应用。",
-              "quote": "该功能通过Google应用中的AI模式图标启用，并且仅适用于已更新的应用版本。"
-            },
-            "费用": {
-              "value": "免费提供。",
-              "quote": "目前这项服务是免费的，用户无需支付额外费用即可使用。"
-            },
-            "语言": {
-              "value": "所有支持的语言中可用。",
-              "quote": "新功能在AI模式的所有支持位置和语言中都已整合。"
-            },
-            "地区": {
-              "value": "全球范围内可用。",
-              "quote": "该更新现已在全球推出，用户可以在任何地方尝试使用这一特性。"
-            }
-          },
           "glossarySources": {
             "SynthID": "https://deepmind.google/models/synthid/"
-          },
-          "review": {
-            "status": "checked_by_model",
-            "issues": []
           },
           "detail": {
             "status": "ok",
@@ -211,8 +158,7 @@ const weeklyLibrary = {
                 "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
               }
             ]
-          },
-          "categoryMethod": "title_rules"
+          }
         },
         {
           "title": "24小时内构建企业专属AI系统：基于小语言模型的创新实践",
@@ -264,33 +210,7 @@ const weeklyLibrary = {
           "date": "2026-12-10T03:14:53+08:00",
           "art": "abstract",
           "eventId": "",
-          "conditionEvidence": {
-            "编程要求": {
-              "value": "使用Python编写，具体代码未提供",
-              "quote": "原文提到使用ThinkStation PGX进行开发，但未明确编程语言细节。"
-            },
-            "安装要求": {
-              "value": "需要特定的AI框架支持，如vLLM等",
-              "quote": "原文未详细说明安装步骤和具体依赖项。"
-            },
-            "费用": {
-              "value": "基于Lenovo ThinkStation PGX和NVIDIA GB10芯片构建",
-              "quote": "发布方表示未提及具体价格信息。"
-            },
-            "语言": {
-              "value": "主要使用英语进行模型训练，但针对巴西葡萄牙语进行了优化",
-              "quote": "原文提到在巴西环境中测试，并对葡萄牙语词汇表进行了专门处理。"
-            },
-            "地区": {
-              "value": "未明确说明适用地区",
-              "quote": "原文未提及具体地区的限制或适用性。"
-            }
-          },
           "glossarySources": {},
-          "review": {
-            "status": "checked_by_model",
-            "issues": []
-          },
           "detail": {
             "status": "ok",
             "sourceUrl": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -319,8 +239,7 @@ const weeklyLibrary = {
                 "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
               }
             ]
-          },
-          "categoryMethod": "title_rules"
+          }
         },
         {
           "title": "谷歌与Kaggle联手推出AI评估强化课程",
@@ -367,33 +286,7 @@ const weeklyLibrary = {
           "date": "2026-12-08T02:00:00+08:00",
           "art": "abstract",
           "eventId": "",
-          "conditionEvidence": {
-            "编程要求": {
-              "value": "开发者需要具备一定的编程基础并熟悉相关技术栈",
-              "quote": "谷歌表示课程面向已部署AI代理的开发者和工程师，他们应具备相应的背景知识（原文未明确说明具体编程要求）"
-            },
-            "安装要求": {
-              "value": "无需额外安装，通过在线资源访问即可",
-              "quote": "课程内容可通过提供的网站链接进行学习，不需要特定软件或工具安装（谷歌表示）"
-            },
-            "费用": {
-              "value": "免费参加",
-              "quote": "谷歌宣布这门五天的AI评估强化课程是免费的，并且现已开放报名（原文未明确说明具体费用细节）"
-            },
-            "语言": {
-              "value": "英文授课为主，但提供多平台支持",
-              "quote": "课程以英文形式呈现，包含白皮书、播客和代码实验等模块。同时提到Playground正在扩展到更多国家和地区（原文未明确说明具体语言要求）"
-            },
-            "地区": {
-              "value": "全球范围开放报名和学习",
-              "quote": "谷歌表示课程面向全球开发者，并且Kaggle也在全球范围内推广这些内容（原文未明确说明具体地区限制）"
-            }
-          },
           "glossarySources": {},
-          "review": {
-            "status": "checked_by_model",
-            "issues": []
-          },
           "detail": {
             "status": "ok",
             "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -422,8 +315,7 @@ const weeklyLibrary = {
                 "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
               }
             ]
-          },
-          "categoryMethod": "title_rules"
+          }
         },
         {
           "title": "Playground 全球扩张：新增30国与40种语言支持",
@@ -470,34 +362,8 @@ const weeklyLibrary = {
           "date": "2026-12-11T01:00:00+08:00",
           "art": "abstract",
           "eventId": "",
-          "conditionEvidence": {
-            "编程要求": {
-              "value": "无特定编程知识需求",
-              "quote": "谷歌在原文中提到：'Whether you want to jump straight into community hits on Explore or bring your own wild concept to life, building a game is now as simple as describing it.' 这表明游戏创建不需要代码技能。"
-            },
-            "安装要求": {
-              "value": "仅需浏览器访问",
-              "quote": "'And because Playground is entirely browser-based, you can play and create seamlessly on mobile and desktop.' 原文明确说明该平台基于网页，无需额外安装即可在移动设备和桌面电脑上使用。"
-            },
-            "费用": {
-              "value": "目前免费提供基础功能",
-              "quote": "'Start creating: playground.google' 这一链接指向的页面未提及任何收费信息，表明基础服务可能仍为免费状态。但高级功能或订阅计划可能存在付费情况（原文未明确说明）。"
-            },
-            "语言": {
-              "value": "支持多种语言操作界面和游戏描述",
-              "quote": "'with support for more than 40 languages.' 原文直接提到平台支持超过40种语言，但并未具体列出哪些语言。用户可通过选择不同语言来使用Playground服务。"
-            },
-            "地区": {
-              "value": "覆盖全球多个国家和地区",
-              "quote": "'expanding to more countries and languages around the world.' 原文提到平台正在向更多国家和语言扩展，但未给出具体数字或列表。用户可通过帮助中心查询支持的国家信息。"
-            }
-          },
           "glossarySources": {
             "SynthID": "https://deepmind.google/models/synthid/"
-          },
-          "review": {
-            "status": "checked_by_model",
-            "issues": []
           },
           "detail": {
             "status": "ok",
@@ -527,8 +393,7 @@ const weeklyLibrary = {
                 "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
               }
             ]
-          },
-          "categoryMethod": "title_rules"
+          }
         }
       ],
       "generation": {
@@ -599,33 +464,7 @@ const weeklyLibrary = {
               "date": "2026-12-10T17:18:08+08:00",
               "art": "abstract",
               "eventId": "",
-              "conditionEvidence": {
-                "编程要求": {
-                  "value": "使用qvac-fabric-speech.cpp或fast-gpu-asr程序运行模型",
-                  "quote": "Both run on phones, laptops and workstations as GGUF (0.6B, 250M-EU-sub) with qvac-fabric-speech.cpp, and on GPUs through NVIDIA NeMo or TensorRT (fast-gpu-asr)."
-                },
-                "安装要求": {
-                  "value": "需要下载相关脚本并配置环境，具体步骤未详细说明",
-                  "quote": "The GGUF builds run unchanged in the qvac-fabric-speech.cpp engine on CPUs and GPUs."
-                },
-                "费用": {
-                  "value": "免费提供用于学术研究和教育目的",
-                  "quote": "These models are intended to support researchers and for educational purposes. Licensed under Apache 2.0 license for research and educational purposes."
-                },
-                "语言": {
-                  "value": "支持英语、法语等8种欧洲语言的识别",
-                  "quote": "TranscribePsy2-0.6B covers the same 25 European languages as Parakeet-TDT-0.6B-v3: Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish and Ukrainian."
-                },
-                "地区": {
-                  "value": "原文未明确说明使用地区限制",
-                  "quote": "原文未明确说明使用地区"
-                }
-              },
               "glossarySources": {},
-              "review": {
-                "status": "checked_by_model",
-                "issues": []
-              },
               "detail": {
                 "status": "ok",
                 "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -658,8 +497,7 @@ const weeklyLibrary = {
                     "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
                   }
                 ]
-              },
-              "categoryMethod": "title_rules"
+              }
             }
           ],
           "sourceCount": 1,
@@ -713,34 +551,8 @@ const weeklyLibrary = {
               "date": "2026-12-11T01:00:00+08:00",
               "art": "abstract",
               "eventId": "",
-              "conditionEvidence": {
-                "编程要求": {
-                  "value": "无需特定的编程知识。",
-                  "quote": "谷歌表示这项服务对用户来说非常直观，不需要额外的编程技能即可使用。"
-                },
-                "安装要求": {
-                  "value": "需要在Android或iOS设备上安装最新版Google应用。",
-                  "quote": "该功能通过Google应用中的AI模式图标启用，并且仅适用于已更新的应用版本。"
-                },
-                "费用": {
-                  "value": "免费提供。",
-                  "quote": "目前这项服务是免费的，用户无需支付额外费用即可使用。"
-                },
-                "语言": {
-                  "value": "所有支持的语言中可用。",
-                  "quote": "新功能在AI模式的所有支持位置和语言中都已整合。"
-                },
-                "地区": {
-                  "value": "全球范围内可用。",
-                  "quote": "该更新现已在全球推出，用户可以在任何地方尝试使用这一特性。"
-                }
-              },
               "glossarySources": {
                 "SynthID": "https://deepmind.google/models/synthid/"
-              },
-              "review": {
-                "status": "checked_by_model",
-                "issues": []
               },
               "detail": {
                 "status": "ok",
@@ -766,8 +578,7 @@ const weeklyLibrary = {
                     "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
                   }
                 ]
-              },
-              "categoryMethod": "title_rules"
+              }
             }
           ],
           "sourceCount": 1,
@@ -826,33 +637,7 @@ const weeklyLibrary = {
               "date": "2026-12-10T03:14:53+08:00",
               "art": "abstract",
               "eventId": "",
-              "conditionEvidence": {
-                "编程要求": {
-                  "value": "使用Python编写，具体代码未提供",
-                  "quote": "原文提到使用ThinkStation PGX进行开发，但未明确编程语言细节。"
-                },
-                "安装要求": {
-                  "value": "需要特定的AI框架支持，如vLLM等",
-                  "quote": "原文未详细说明安装步骤和具体依赖项。"
-                },
-                "费用": {
-                  "value": "基于Lenovo ThinkStation PGX和NVIDIA GB10芯片构建",
-                  "quote": "发布方表示未提及具体价格信息。"
-                },
-                "语言": {
-                  "value": "主要使用英语进行模型训练，但针对巴西葡萄牙语进行了优化",
-                  "quote": "原文提到在巴西环境中测试，并对葡萄牙语词汇表进行了专门处理。"
-                },
-                "地区": {
-                  "value": "未明确说明适用地区",
-                  "quote": "原文未提及具体地区的限制或适用性。"
-                }
-              },
               "glossarySources": {},
-              "review": {
-                "status": "checked_by_model",
-                "issues": []
-              },
               "detail": {
                 "status": "ok",
                 "sourceUrl": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -881,8 +666,7 @@ const weeklyLibrary = {
                     "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
                   }
                 ]
-              },
-              "categoryMethod": "title_rules"
+              }
             }
           ],
           "sourceCount": 1,
@@ -936,33 +720,7 @@ const weeklyLibrary = {
               "date": "2026-12-08T02:00:00+08:00",
               "art": "abstract",
               "eventId": "",
-              "conditionEvidence": {
-                "编程要求": {
-                  "value": "开发者需要具备一定的编程基础并熟悉相关技术栈",
-                  "quote": "谷歌表示课程面向已部署AI代理的开发者和工程师，他们应具备相应的背景知识（原文未明确说明具体编程要求）"
-                },
-                "安装要求": {
-                  "value": "无需额外安装，通过在线资源访问即可",
-                  "quote": "课程内容可通过提供的网站链接进行学习，不需要特定软件或工具安装（谷歌表示）"
-                },
-                "费用": {
-                  "value": "免费参加",
-                  "quote": "谷歌宣布这门五天的AI评估强化课程是免费的，并且现已开放报名（原文未明确说明具体费用细节）"
-                },
-                "语言": {
-                  "value": "英文授课为主，但提供多平台支持",
-                  "quote": "课程以英文形式呈现，包含白皮书、播客和代码实验等模块。同时提到Playground正在扩展到更多国家和地区（原文未明确说明具体语言要求）"
-                },
-                "地区": {
-                  "value": "全球范围开放报名和学习",
-                  "quote": "谷歌表示课程面向全球开发者，并且Kaggle也在全球范围内推广这些内容（原文未明确说明具体地区限制）"
-                }
-              },
               "glossarySources": {},
-              "review": {
-                "status": "checked_by_model",
-                "issues": []
-              },
               "detail": {
                 "status": "ok",
                 "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -991,8 +749,7 @@ const weeklyLibrary = {
                     "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
                   }
                 ]
-              },
-              "categoryMethod": "title_rules"
+              }
             }
           ],
           "sourceCount": 1,
@@ -1046,34 +803,8 @@ const weeklyLibrary = {
               "date": "2026-12-11T01:00:00+08:00",
               "art": "abstract",
               "eventId": "",
-              "conditionEvidence": {
-                "编程要求": {
-                  "value": "无特定编程知识需求",
-                  "quote": "谷歌在原文中提到：'Whether you want to jump straight into community hits on Explore or bring your own wild concept to life, building a game is now as simple as describing it.' 这表明游戏创建不需要代码技能。"
-                },
-                "安装要求": {
-                  "value": "仅需浏览器访问",
-                  "quote": "'And because Playground is entirely browser-based, you can play and create seamlessly on mobile and desktop.' 原文明确说明该平台基于网页，无需额外安装即可在移动设备和桌面电脑上使用。"
-                },
-                "费用": {
-                  "value": "目前免费提供基础功能",
-                  "quote": "'Start creating: playground.google' 这一链接指向的页面未提及任何收费信息，表明基础服务可能仍为免费状态。但高级功能或订阅计划可能存在付费情况（原文未明确说明）。"
-                },
-                "语言": {
-                  "value": "支持多种语言操作界面和游戏描述",
-                  "quote": "'with support for more than 40 languages.' 原文直接提到平台支持超过40种语言，但并未具体列出哪些语言。用户可通过选择不同语言来使用Playground服务。"
-                },
-                "地区": {
-                  "value": "覆盖全球多个国家和地区",
-                  "quote": "'expanding to more countries and languages around the world.' 原文提到平台正在向更多国家和语言扩展，但未给出具体数字或列表。用户可通过帮助中心查询支持的国家信息。"
-                }
-              },
               "glossarySources": {
                 "SynthID": "https://deepmind.google/models/synthid/"
-              },
-              "review": {
-                "status": "checked_by_model",
-                "issues": []
               },
               "detail": {
                 "status": "ok",
@@ -1103,8 +834,7 @@ const weeklyLibrary = {
                     "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
                   }
                 ]
-              },
-              "categoryMethod": "title_rules"
+              }
             }
           ],
           "sourceCount": 1,
@@ -1160,33 +890,7 @@ const weeklyLibrary = {
               "date": "2026-12-10T17:18:08+08:00",
               "art": "abstract",
               "eventId": "",
-              "conditionEvidence": {
-                "编程要求": {
-                  "value": "使用qvac-fabric-speech.cpp或fast-gpu-asr程序运行模型",
-                  "quote": "Both run on phones, laptops and workstations as GGUF (0.6B, 250M-EU-sub) with qvac-fabric-speech.cpp, and on GPUs through NVIDIA NeMo or TensorRT (fast-gpu-asr)."
-                },
-                "安装要求": {
-                  "value": "需要下载相关脚本并配置环境，具体步骤未详细说明",
-                  "quote": "The GGUF builds run unchanged in the qvac-fabric-speech.cpp engine on CPUs and GPUs."
-                },
-                "费用": {
-                  "value": "免费提供用于学术研究和教育目的",
-                  "quote": "These models are intended to support researchers and for educational purposes. Licensed under Apache 2.0 license for research and educational purposes."
-                },
-                "语言": {
-                  "value": "支持英语、法语等8种欧洲语言的识别",
-                  "quote": "TranscribePsy2-0.6B covers the same 25 European languages as Parakeet-TDT-0.6B-v3: Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish and Ukrainian."
-                },
-                "地区": {
-                  "value": "原文未明确说明使用地区限制",
-                  "quote": "原文未明确说明使用地区"
-                }
-              },
               "glossarySources": {},
-              "review": {
-                "status": "checked_by_model",
-                "issues": []
-              },
               "detail": {
                 "status": "ok",
                 "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -1219,8 +923,7 @@ const weeklyLibrary = {
                     "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
                   }
                 ]
-              },
-              "categoryMethod": "title_rules"
+              }
             },
             {
               "title": "QVAC TranscribePsy2：更精准的多语言语音识别模型发布",
@@ -1267,33 +970,7 @@ const weeklyLibrary = {
               "date": "2026-12-10T17:18:08+08:00",
               "art": "abstract",
               "eventId": "",
-              "conditionEvidence": {
-                "编程要求": {
-                  "value": "使用qvac-fabric-speech.cpp或fast-gpu-asr程序运行模型",
-                  "quote": "Both run on phones, laptops and workstations as GGUF (0.6B, 250M-EU-sub) with qvac-fabric-speech.cpp, and on GPUs through NVIDIA NeMo or TensorRT (fast-gpu-asr)."
-                },
-                "安装要求": {
-                  "value": "需要下载相关脚本并配置环境，具体步骤未详细说明",
-                  "quote": "The GGUF builds run unchanged in the qvac-fabric-speech.cpp engine on CPUs and GPUs."
-                },
-                "费用": {
-                  "value": "免费提供用于学术研究和教育目的",
-                  "quote": "These models are intended to support researchers and for educational purposes. Licensed under Apache 2.0 license for research and educational purposes."
-                },
-                "语言": {
-                  "value": "支持英语、法语等8种欧洲语言的识别",
-                  "quote": "TranscribePsy2-0.6B covers the same 25 European languages as Parakeet-TDT-0.6B-v3: Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish and Ukrainian."
-                },
-                "地区": {
-                  "value": "原文未明确说明使用地区限制",
-                  "quote": "原文未明确说明使用地区"
-                }
-              },
               "glossarySources": {},
-              "review": {
-                "status": "checked_by_model",
-                "issues": []
-              },
               "detail": {
                 "status": "ok",
                 "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -1327,7 +1004,6 @@ const weeklyLibrary = {
                   }
                 ]
               },
-              "categoryMethod": "title_rules",
               "demo": true
             }
           ],
@@ -1382,34 +1058,8 @@ const weeklyLibrary = {
               "date": "2026-12-11T01:00:00+08:00",
               "art": "abstract",
               "eventId": "",
-              "conditionEvidence": {
-                "编程要求": {
-                  "value": "无需特定的编程知识。",
-                  "quote": "谷歌表示这项服务对用户来说非常直观，不需要额外的编程技能即可使用。"
-                },
-                "安装要求": {
-                  "value": "需要在Android或iOS设备上安装最新版Google应用。",
-                  "quote": "该功能通过Google应用中的AI模式图标启用，并且仅适用于已更新的应用版本。"
-                },
-                "费用": {
-                  "value": "免费提供。",
-                  "quote": "目前这项服务是免费的，用户无需支付额外费用即可使用。"
-                },
-                "语言": {
-                  "value": "所有支持的语言中可用。",
-                  "quote": "新功能在AI模式的所有支持位置和语言中都已整合。"
-                },
-                "地区": {
-                  "value": "全球范围内可用。",
-                  "quote": "该更新现已在全球推出，用户可以在任何地方尝试使用这一特性。"
-                }
-              },
               "glossarySources": {
                 "SynthID": "https://deepmind.google/models/synthid/"
-              },
-              "review": {
-                "status": "checked_by_model",
-                "issues": []
               },
               "detail": {
                 "status": "ok",
@@ -1435,8 +1085,7 @@ const weeklyLibrary = {
                     "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
                   }
                 ]
-              },
-              "categoryMethod": "title_rules"
+              }
             }
           ],
           "sourceCount": 1,
@@ -1495,33 +1144,7 @@ const weeklyLibrary = {
               "date": "2026-12-10T03:14:53+08:00",
               "art": "abstract",
               "eventId": "",
-              "conditionEvidence": {
-                "编程要求": {
-                  "value": "使用Python编写，具体代码未提供",
-                  "quote": "原文提到使用ThinkStation PGX进行开发，但未明确编程语言细节。"
-                },
-                "安装要求": {
-                  "value": "需要特定的AI框架支持，如vLLM等",
-                  "quote": "原文未详细说明安装步骤和具体依赖项。"
-                },
-                "费用": {
-                  "value": "基于Lenovo ThinkStation PGX和NVIDIA GB10芯片构建",
-                  "quote": "发布方表示未提及具体价格信息。"
-                },
-                "语言": {
-                  "value": "主要使用英语进行模型训练，但针对巴西葡萄牙语进行了优化",
-                  "quote": "原文提到在巴西环境中测试，并对葡萄牙语词汇表进行了专门处理。"
-                },
-                "地区": {
-                  "value": "未明确说明适用地区",
-                  "quote": "原文未提及具体地区的限制或适用性。"
-                }
-              },
               "glossarySources": {},
-              "review": {
-                "status": "checked_by_model",
-                "issues": []
-              },
               "detail": {
                 "status": "ok",
                 "sourceUrl": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -1550,8 +1173,7 @@ const weeklyLibrary = {
                     "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
                   }
                 ]
-              },
-              "categoryMethod": "title_rules"
+              }
             }
           ],
           "sourceCount": 1,
@@ -1605,33 +1227,7 @@ const weeklyLibrary = {
               "date": "2026-12-08T02:00:00+08:00",
               "art": "abstract",
               "eventId": "",
-              "conditionEvidence": {
-                "编程要求": {
-                  "value": "开发者需要具备一定的编程基础并熟悉相关技术栈",
-                  "quote": "谷歌表示课程面向已部署AI代理的开发者和工程师，他们应具备相应的背景知识（原文未明确说明具体编程要求）"
-                },
-                "安装要求": {
-                  "value": "无需额外安装，通过在线资源访问即可",
-                  "quote": "课程内容可通过提供的网站链接进行学习，不需要特定软件或工具安装（谷歌表示）"
-                },
-                "费用": {
-                  "value": "免费参加",
-                  "quote": "谷歌宣布这门五天的AI评估强化课程是免费的，并且现已开放报名（原文未明确说明具体费用细节）"
-                },
-                "语言": {
-                  "value": "英文授课为主，但提供多平台支持",
-                  "quote": "课程以英文形式呈现，包含白皮书、播客和代码实验等模块。同时提到Playground正在扩展到更多国家和地区（原文未明确说明具体语言要求）"
-                },
-                "地区": {
-                  "value": "全球范围开放报名和学习",
-                  "quote": "谷歌表示课程面向全球开发者，并且Kaggle也在全球范围内推广这些内容（原文未明确说明具体地区限制）"
-                }
-              },
               "glossarySources": {},
-              "review": {
-                "status": "checked_by_model",
-                "issues": []
-              },
               "detail": {
                 "status": "ok",
                 "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -1660,8 +1256,7 @@ const weeklyLibrary = {
                     "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
                   }
                 ]
-              },
-              "categoryMethod": "title_rules"
+              }
             }
           ],
           "sourceCount": 1,
@@ -1715,34 +1310,8 @@ const weeklyLibrary = {
               "date": "2026-12-11T01:00:00+08:00",
               "art": "abstract",
               "eventId": "",
-              "conditionEvidence": {
-                "编程要求": {
-                  "value": "无特定编程知识需求",
-                  "quote": "谷歌在原文中提到：'Whether you want to jump straight into community hits on Explore or bring your own wild concept to life, building a game is now as simple as describing it.' 这表明游戏创建不需要代码技能。"
-                },
-                "安装要求": {
-                  "value": "仅需浏览器访问",
-                  "quote": "'And because Playground is entirely browser-based, you can play and create seamlessly on mobile and desktop.' 原文明确说明该平台基于网页，无需额外安装即可在移动设备和桌面电脑上使用。"
-                },
-                "费用": {
-                  "value": "目前免费提供基础功能",
-                  "quote": "'Start creating: playground.google' 这一链接指向的页面未提及任何收费信息，表明基础服务可能仍为免费状态。但高级功能或订阅计划可能存在付费情况（原文未明确说明）。"
-                },
-                "语言": {
-                  "value": "支持多种语言操作界面和游戏描述",
-                  "quote": "'with support for more than 40 languages.' 原文直接提到平台支持超过40种语言，但并未具体列出哪些语言。用户可通过选择不同语言来使用Playground服务。"
-                },
-                "地区": {
-                  "value": "覆盖全球多个国家和地区",
-                  "quote": "'expanding to more countries and languages around the world.' 原文提到平台正在向更多国家和语言扩展，但未给出具体数字或列表。用户可通过帮助中心查询支持的国家信息。"
-                }
-              },
               "glossarySources": {
                 "SynthID": "https://deepmind.google/models/synthid/"
-              },
-              "review": {
-                "status": "checked_by_model",
-                "issues": []
               },
               "detail": {
                 "status": "ok",
@@ -1772,8 +1341,7 @@ const weeklyLibrary = {
                     "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
                   }
                 ]
-              },
-              "categoryMethod": "title_rules"
+              }
             }
           ],
           "sourceCount": 1,
