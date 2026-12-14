@@ -13,7 +13,7 @@ function fail(title, msg) {
   box.hidden = false
   box.innerHTML = '<h2>' + escD(title) + '</h2><p>' + escD(msg) + '</p>' +
     '<p>你可以返回首页，从其他条目重新进入。</p>' +
-    '<a href="./">← 返回本周资讯</a>'
+    '<a href="index.html">← 返回本周资讯</a>'
 }
 
 function blockHtml(b) {
@@ -36,7 +36,9 @@ function init() {
   }
   if (!id) return fail('未指定文章', '链接中没有文章编号，请从首页的“阅读全文”入口重新进入。')
 
-  const a = issue.items.find(x => x.id === id)
+  if (!activeEdition) return fail('未找到这一期', '请从往期归档选择存在的期号。')
+  const raw = activeEdition.articles.find(x => x.id === id)
+  const a = raw ? {...raw, editionId:activeEdition.id} : null
   if (!a) return fail('未找到这篇文章', '文章编号 ' + id + ' 不存在，可能链接已失效或该期周报已更新。')
 
   let d
@@ -61,14 +63,16 @@ function init() {
   const body = d.blocks.map(blockHtml).join('')
   const original = escD(a.url || '')
   const official = /^https:\/\/(blog\.google|huggingface\.co)\//.test(a.url || '') ? '<a href="' + original + '" target="_blank" rel="noopener noreferrer">访问官方原文</a>' : ''
-  $d('#article-body').innerHTML = (g ? beginnerSections(g) : '') +
+  const reviewHtml=a.review?.status==='needs_review'?'<section class="review-notice"><h2>自动复核有待核对点</h2><p>此条目仅供本地预览，当前发布程序不会将它自动上传。下列意见来自本地模型，也可能误判。</p><ul>'+a.review.issues.map(x=>'<li>'+escD(x.claim)+'<br>'+escD(x.reason)+'</li>').join('')+'</ul></section>':''
+  const glossaryHtml=a.glossarySources&&Object.keys(a.glossarySources).length?'<section class="glossary-sources"><h3>术语背景来源</h3>'+Object.entries(a.glossarySources).map(([term,url])=>'<p><a href="'+escD(url)+'" target="_blank" rel="noopener noreferrer">'+escD(term)+' 官方说明</a></p>').join('')+'</section>':''
+  $d('#article-body').innerHTML = reviewHtml+(g ? beginnerSections(g) : '')+glossaryHtml +
     '<details class="advanced-reading"><summary>深入阅读 · 展开原有中文整理</summary><p class="advanced-note">以下保留原有长文，包含较多技术术语，尚未逐段核验。</p>' + body + '</details>' +
-    '<div class="detail-source"><h3>原文出处</h3>' +
+    reportsHtml(a,escD) + '<div class="detail-source"><h3>原文出处</h3>' +
     '<p>来源：' + escD(d.sourceLabel || a.source) + (d.published ? ' · 发布于 ' + escD(d.published) : '') + '</p>' +
     '<p>' + official + '</p><p class="source-url">' + original + '</p>' +
     (d.translatedAt ? '<p>中文整理于 ' + escD(d.translatedAt) + '，尚未逐段核验。</p>' : '') +
     '<p>本页为中文整理，不代表发布方中文全文；具体信息以官方原文为准。</p>' +
-    '<a class="back" href="./">← 返回本周资讯</a></div>'
+    '<a class="back" href="index.html">← 返回本周资讯</a></div>'
 
   $d('#article-head').hidden = false
   $d('#article-body').hidden = false
@@ -77,9 +81,13 @@ function init() {
 function navHighlight() {
   document.querySelectorAll('nav a').forEach(el => {
     const t = el.getAttribute('href')
-    if ((t === './' && !location.search) || (t === './?view=saved' && location.search.includes('view=saved')) ||
-        (t === './?view=about' && location.search.includes('view=about'))) el.classList.add('on')
+    if ((t === 'index.html' && !location.search) || (t === 'index.html?view=saved' && location.search.includes('view=saved')) ||
+        (t === 'index.html?view=about' && location.search.includes('view=about'))) el.classList.add('on')
   })
 }
 
 init()
+
+if(activeEdition){
+ document.querySelectorAll('a[href="index.html"]').forEach(a=>{a.href='index.html?'+new URLSearchParams({edition:activeEdition.id,...(demoMode?{demo:'1'}:{})});if(a.classList.contains('detail-back')||a.classList.contains('back'))a.textContent='← 返回这一期'})
+}

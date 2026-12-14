@@ -1,5 +1,39 @@
 /* Editorial direction. Unslop by Damir Sokolovsky, https://heydamir.design/unslop — CC BY 4.0 */
 :root{--ink:#192b37;--secondary:#52616a;--muted:#697780;--blue:#185ac5;--line:#dfe4e7;--paper:#fff;--wash:#f3f5f6}
+/* Preview features follow the site's existing editorial palette. */
+.preview-bar{padding:8px 24px;text-align:center;font-size:13px;background:#edf3fc;color:#234d82;border-bottom:1px solid #d9e5f5}
+.preview-bar a{margin-left:16px;text-decoration:underline;text-underline-offset:3px}
+nav a{display:flex;align-items:center;position:relative;color:var(--secondary);white-space:nowrap}
+.edition-toolbar{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;border-top:1px solid var(--line)}
+.edition-toolbar small{display:block;font-size:12px;color:var(--muted)}
+.edition-toolbar strong{display:block;font-size:19px;font-weight:600;margin-top:4px}
+.edition-actions{display:flex;flex-direction:column;gap:4px;text-align:right;font-size:13px;color:var(--secondary)}
+.demo-notice{padding:16px 20px;background:#fff8e9;border-left:3px solid #9c7432;margin-bottom:20px;font-size:14px}
+.event-sources{position:relative;z-index:1;margin:20px 0 0;background:var(--wash);padding:12px 16px;border-radius:4px;font-size:14px}
+.event-sources summary{cursor:pointer;color:var(--blue);font-weight:500;min-height:24px}
+.event-sources p{font-size:13px;margin-top:12px}
+.event-sources ul{padding:0;list-style:none;margin:8px 0 0}
+.event-sources li{padding:12px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.event-sources li strong,.event-sources li span{display:block;font-size:13px}
+.archive-main{padding-block:48px 64px;min-height:70vh}
+.archive-kicker{color:var(--blue);font-size:14px}
+.archive-main h1{margin:12px 0 16px}
+.archive-intro{max-width:42em;font-size:15px}
+.archive-status{display:flex;align-items:center;gap:12px;margin:40px 0 20px}
+.archive-status span{font-size:14px;color:var(--muted)}
+.archive-card{display:flex;justify-content:space-between;align-items:center;gap:24px;border-block:1px solid var(--line);padding:28px 0}
+.archive-card h2{margin:8px 0;font-size:24px}
+.archive-card h2 a{color:var(--ink)}
+.archive-card p{font-size:14px}
+.edition-state{font-size:13px;color:var(--blue)}
+.archive-categories{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.archive-categories span{font-size:12px;padding:4px 8px;background:var(--wash);color:var(--secondary);border-radius:4px}
+.edition-read{white-space:nowrap;font-size:14px}
+.archive-note{padding:24px;background:var(--wash);margin-top:32px;border-radius:8px}
+.archive-note h2{font-size:17px;margin-bottom:8px}
+.archive-note p{font-size:14px}
+@media(max-width:1100px){.bar{gap:24px}nav{gap:20px}.bar label,.bar .site-search{width:180px}}
+@media(max-width:700px){.edition-toolbar{align-items:flex-start;flex-direction:column;gap:12px}.edition-actions{text-align:left}.archive-main{padding-top:32px}.archive-card{align-items:flex-start;flex-direction:column;gap:20px}.archive-card h2{font-size:22px}.preview-bar{padding:8px 16px}.preview-bar a{display:inline-block;margin-left:8px}.archive-note{padding:20px}.archive-main .archive-intro{font-size:14px}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "PingFang SC","Microsoft YaHei",sans-serif;line-break:strict;font-variant-numeric:tabular-nums}
 button,input{font:inherit;color:inherit;border:0;background:none;padding:0}
@@ -98,6 +132,7 @@ h1{font-size:28px;line-height:1.45;margin:12px 0}
 .status{padding-top:20px}
 }
 @media(max-width:365px){h1{font-size:25px}}
+@media(max-width:365px){nav{gap:16px;font-size:13px}nav a{font-size:13px!important}.edition-actions{font-size:12px}}
 /* Beginner reading keeps the editorial palette and existing controls. */
 .reading-level{display:inline-block;font-size:13px;color:var(--secondary);background:var(--wash);padding:2px 8px;border-radius:4px;margin-top:12px}
 .copy .reading-level{margin-top:8px}
@@ -118,3 +153,5 @@ h1{font-size:28px;line-height:1.45;margin:12px 0}
 dialog .beginner-one{margin-top:24px;padding:20px}
 dialog .beginner-section h2,dialog .beginner-one h2{font-size:19px}
 @media(max-width:700px){.beginner-one{padding:20px}.beginner-section{padding:24px 0}.beginner-section h2,.beginner-one h2{font-size:20px}.requirements>div{grid-template-columns:64px 1fr;gap:12px;font-size:14px}.reading-level{font-size:12px}}
+
+.automation-disclosure{font-size:13px;color:var(--muted);padding:0 0 20px}.review-badge{display:inline-block;color:#815b20;background:#fff5df;font-size:12px;padding:2px 8px;margin:8px 0 0 8px;border-radius:4px}.review-notice{background:#fff8e9;padding:20px;border-left:3px solid #9c7432}.review-notice h2{font-size:20px}.review-notice p,.review-notice li{font-size:14px}.glossary-sources{padding-block:20px;border-bottom:1px solid var(--line)}
