@@ -49,16 +49,20 @@ function init() {
       '「' + a.title + '」的原文正文暂时无法显示，可能是来源站点无法访问或翻译未完成。本站没有跳转到外部网页，请稍后重试或返回首页浏览其他条目。')
   }
 
-  document.title = a.title + ' · 智讯周报'
+  const g=beginnerGuides[a.id]
+  document.title = (g ? g.title : a.title) + ' · 智讯周报'
   $d('#article-meta').innerHTML =
     '<span class="tag t' + catsOf(a) + '">' + escD(a.category) + '</span>' + escD(a.source) +
     '<i></i>' + escD((a.date || '').slice(0, 10))
 
-  $d('#article-title').textContent = a.title
+  $d('#article-title').textContent = g ? g.title : a.title
+  $d('#article-original').textContent = '原始标题 · ' + a.original
+  $d('#article-level').textContent = g ? g.level : '中文整理'
   const body = d.blocks.map(blockHtml).join('')
   const original = escD(a.url || '')
   const official = /^https:\/\/(blog\.google|huggingface\.co)\//.test(a.url || '') ? '<a href="' + original + '" target="_blank" rel="noopener noreferrer">访问官方原文</a>' : ''
-  $d('#article-body').innerHTML = body +
+  $d('#article-body').innerHTML = (g ? beginnerSections(g) : '') +
+    '<details class="advanced-reading"><summary>深入阅读 · 展开原有中文整理</summary><p class="advanced-note">以下保留原有长文，包含较多技术术语，尚未逐段核验。</p>' + body + '</details>' +
     '<div class="detail-source"><h3>原文出处</h3>' +
     '<p>来源：' + escD(d.sourceLabel || a.source) + (d.published ? ' · 发布于 ' + escD(d.published) : '') + '</p>' +
     '<p>' + official + '</p><p class="source-url">' + original + '</p>' +

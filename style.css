@@ -98,3 +98,23 @@ h1{font-size:28px;line-height:1.45;margin:12px 0}
 .status{padding-top:20px}
 }
 @media(max-width:365px){h1{font-size:25px}}
+/* Beginner reading keeps the editorial palette and existing controls. */
+.reading-level{display:inline-block;font-size:13px;color:var(--secondary);background:var(--wash);padding:2px 8px;border-radius:4px;margin-top:12px}
+.copy .reading-level{margin-top:8px}
+.copy>p{line-height:1.8}
+.beginner-one{padding:24px;background:#f1f5fa;border-left:3px solid var(--blue);border-radius:0 8px 8px 0}
+.beginner-section{padding:28px 0;border-bottom:1px solid var(--line)}
+.beginner-one h2,.beginner-section h2{font:700 21px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;margin:0 0 12px}
+.beginner-one p,.beginner-section p{margin:12px 0 0;line-height:1.8}
+.example-label{font-size:13px;color:var(--muted);display:block}
+.beginner-section ul{padding-left:24px;margin:12px 0 0}
+.beginner-section li{margin:12px 0;line-height:1.8;color:var(--secondary)}
+.requirements,.terms{margin:16px 0 0}
+.requirements>div{display:grid;grid-template-columns:80px 1fr;gap:16px;border-top:1px solid var(--line);padding:12px 0;font-size:15px}
+.requirements dt,.terms dt{font-weight:500;color:var(--ink)}
+.requirements dd,.terms dd{margin:0;color:var(--secondary);overflow-wrap:anywhere}
+.terms>div{margin:16px 0}
+.terms dd{margin-top:4px;font-size:15px;line-height:1.8}
+dialog .beginner-one{margin-top:24px;padding:20px}
+dialog .beginner-section h2,dialog .beginner-one h2{font-size:19px}
+@media(max-width:700px){.beginner-one{padding:20px}.beginner-section{padding:24px 0}.beginner-section h2,.beginner-one h2{font-size:20px}.requirements>div{grid-template-columns:64px 1fr;gap:12px;font-size:14px}.reading-level{font-size:12px}}
