@@ -1,6 +1,2087 @@
 const weeklyLibrary = {
-  "currentEdition": "2026-W51",
+  "currentEdition": "2026-W52",
   "editions": [
+    {
+      "id": "2026-W52",
+      "title": "2026 年第 52 周",
+      "updated": "2026-12-21T20:14+08:00",
+      "articles": [
+        {
+          "title": "谷歌财经App上线iOS平台 助力实时投资管理",
+          "summary": "谷歌今日正式推出其财经应用的iOS版本，全球用户可通过苹果设备享受更便捷的投资跟踪服务。新应用提供实时市场数据、即时洞察功能以及自动同步的跨平台投资组合管理。",
+          "term": "Google Finance App",
+          "definition": "一款由谷歌开发的移动应用程序，旨在为用户提供金融市场信息和投资工具。它最初在Android平台上推出，现在扩展到iOS设备，并提供了实时股票行情、投资组合跟踪等功能。",
+          "advice": "作为一款免费应用，建议用户充分利用其提供的实时数据和AI分析功能来辅助投资决策。但请注意，该应用的功能基于谷歌的服务，可能不适用于所有地区的金融市场。",
+          "price": "待核实，原文未明确说明。",
+          "region": "待核实，原文未明确说明。",
+          "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+          "category": "其他",
+          "beginner": {
+            "title": "新手入门指南：如何使用谷歌财经App管理投资？",
+            "summary": "这款应用专为希望跟踪和理解自己投资组合的新手设计。通过简单的界面，您可以轻松创建并监控您的资产配置情况。",
+            "one": "Google Finance App是一款集成了实时市场数据、投资组合管理和AI驱动洞察的工具。它允许用户在移动设备上查看股票价格变动，并提供即时分析以帮助做出投资决策。",
+            "example": "设想您是一名刚开始接触股市的学生，想要跟踪几支感兴趣的科技股。使用谷歌财经App，您可以轻松创建一个包含这些股票的投资组合，并实时监控它们的价格变化和相关新闻动态。",
+            "level": "技术进阶",
+            "changes": [
+              "实时市场数据功能让用户能够即时了解股票价格变动情况。",
+              "投资组合同步特性确保在手机、平板或电脑上都能查看最新的资产配置信息。"
+            ],
+            "requirements": {
+              "编程要求": "待核实，原文未明确说明。",
+              "安装要求": "待核实，原文未明确说明。",
+              "费用": "待核实，原文未明确说明。",
+              "语言": "待核实，原文未明确说明。",
+              "地区": "待核实，原文未明确说明。"
+            },
+            "terms": [
+              [
+                "Market Trends",
+                "市场趋势"
+              ],
+              [
+                "Stock Comparison",
+                "股票比较"
+              ]
+            ]
+          },
+          "id": "e5453592470c",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "original": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "source": "Google AI",
+          "date": "2026-12-18T01:00:00+08:00",
+          "art": "abstract",
+          "eventId": "",
+          "glossarySources": {},
+          "detail": {
+            "status": "ok",
+            "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+            "sourceLabel": "Google AI",
+            "published": "2026-12-18",
+            "translatedAt": "2026-12-21",
+            "blocks": [
+              {
+                "t": "lead",
+                "v": "谷歌今日正式推出其财经应用的iOS版本，为全球用户提供了一个全新的投资管理工具。"
+              },
+              {
+                "t": "p",
+                "v": "新发布的Google Finance App在iOS平台上提供了实时市场数据功能，用户可以随时跟踪股票价格变动并获取即时分析。"
+              },
+              {
+                "t": "note",
+                "v": "值得注意的是，该应用的AI洞察功能能够回答用户的金融问题，并提供相关网页链接作为参考信息。"
+              },
+              {
+                "t": "note",
+                "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Diffusers.js：在浏览器中本地运行扩散模型生成图像、视频和音乐",
+          "summary": "Diffusers.js 是一个 JavaScript 库，能够在您的浏览器中直接运行先进的扩散模型。无需服务器或 API 密钥，所有操作都在您自己的设备上完成，包括图像生成与编辑、短视频制作以及音乐创作。",
+          "term": "WebGPU",
+          "definition": "一种基于 GPU 的并行计算标准，允许在网页环境中利用高性能图形处理器进行加速计算。",
+          "advice": "Diffusers.js 使用 WebGPU 技术实现本地 GPU 加速，无需服务器支持。开发者可以通过调用 `from_pretrained` 和 pipeline 方法来使用预训练模型生成图像、视频或音乐。",
+          "price": "待核实，原文未明确说明。",
+          "region": "待核实，原文未明确说明。",
+          "conditions": "待核实，原文未明确说明。通过 npm 安装或从 CDN 引入库文件，首次运行会下载模型权重并缓存到本地设备。",
+          "category": "图像与视频",
+          "beginner": {
+            "title": "Diffusers.js：在浏览器中本地运行扩散模型生成图像、视频和音乐",
+            "summary": "Diffusers.js 是一个 JavaScript 库，能够在您的设备上直接运行先进的扩散模型。无需服务器或 API 密钥，所有操作都在您自己的设备完成。",
+            "one": "Diffusers.js 的主要用途是在浏览器中本地运行扩散模型，进行图像生成与编辑、短视频制作以及音乐创作等任务。",
+            "example": "假设你想在网页上实现一个简单的图像生成功能，你可以使用 Diffusers.js 调用 Bonsai Image 模型，通过 `from_pretrained` 加载模型，然后传入提示词（prompt）来生成图像，并将结果展示在页面上。",
+            "level": "技术进阶",
+            "changes": [
+              "Diffusers.js 使用 WebGPU 技术实现本地 GPU 加速，无需服务器支持。开发者可以通过调用 `from_pretrained` 和 pipeline 方法快速集成扩散模型到现有项目中。",
+              "它支持多种模型格式（如 safetensors、GGUF 等），并能直接从 Hugging Face Hub 加载预训练模型。",
+              "Diffusers.js 的 API 与 PyTorch 类似，便于熟悉 Python 扩散模型的开发者快速上手。"
+            ],
+            "requirements": {
+              "编程要求": "待核实，原文未明确说明。",
+              "安装要求": "通过 npm 安装或从 CDN 引入库文件，首次运行会下载模型权重并缓存到本地设备",
+              "费用": "待核实，原文未明确说明。",
+              "语言": "待核实，原文未明确说明。",
+              "地区": "待核实，原文未明确说明。"
+            },
+            "terms": [
+              [
+                "WebGPU",
+                "一种基于 GPU 的并行计算标准，允许在网页环境中利用高性能图形处理器进行加速计算。"
+              ],
+              [
+                "LoRA",
+                "低秩适应（Low-Rank Adaptation）技术，用于微调大型预训练模型的一种方法，可以减少所需的参数量和计算资源。"
+              ]
+            ]
+          },
+          "id": "1e8315f87eba",
+          "url": "https://huggingface.co/blog/diffusersjs",
+          "original": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "source": "Hugging Face",
+          "date": "2026-12-15T08:00:00+08:00",
+          "art": "abstract",
+          "eventId": "",
+          "glossarySources": {},
+          "detail": {
+            "status": "ok",
+            "sourceUrl": "https://huggingface.co/blog/diffusersjs",
+            "sourceLabel": "Hugging Face",
+            "published": "2026-12-15",
+            "translatedAt": "2026-12-21",
+            "blocks": [
+              {
+                "t": "lead",
+                "v": "Diffusers.js 是一个 JavaScript 库，能够在您的浏览器中直接运行先进的扩散模型。无需服务器或 API 密钥，所有操作都在您自己的设备上完成，包括图像生成与编辑、短视频制作以及音乐创作。"
+              },
+              {
+                "t": "p",
+                "v": "Diffusers.js 支持八种不同的模型家族：Qwen-Image 2.1、FLUX.3 Klein、Ideogram 4.6 等用于图像生成和编辑；Wan 2.1 用于视频制作；ACE-Step 1.5 XL Turbo 用于音乐创作。"
+              },
+              {
+                "t": "p",
+                "v": "该库通过 WebGPU 技术实现了 GPU 加速，并提供了与 PyTorch 类似的 API 接口，便于开发者快速上手和集成到现有项目中。"
+              },
+              {
+                "t": "note",
+                "v": "Diffusers.js 需要浏览器支持 WebGPU，建议使用 Chrome 或 Edge 浏览器，并可能需要启用实验性功能 chrome://flags/#enable-unsafe-webgpu 来获得最佳性能。首次运行会下载模型权重并缓存到本地设备中。"
+              },
+              {
+                "t": "p",
+                "v": "Diffusers.js 是一个预览版库，其 API 可能会在后续版本中发生变化。开发者在使用时建议指定确切的版本号以确保稳定性。"
+              },
+              {
+                "t": "note",
+                "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+              }
+            ]
+          }
+        },
+        {
+          "title": "EmbeddingGemma 医疗生物嵌入模型发布",
+          "summary": "Google DeepMind 推出的 EmbeddingGemma for Biomedicine 是一个开放、轻量级的多模态嵌入模型，专为医疗AI开发者和研究人员设计。该模型统一了医学图像、临床文本和单细胞数据，支持私有部署、离线搜索与检索增强生成（RAG）应用开发。",
+          "term": "EmbeddingGemma for Biomedicine",
+          "definition": "基于Gemma 4架构构建的开放嵌入模型，用于医疗AI领域。它将医学图像、临床文本和单细胞数据映射到共享嵌入空间中，帮助开发者构建私有化部署的应用。",
+          "advice": "该模型适用于需要处理多模态医疗数据并保持隐私的研究场景，支持在医院服务器或完全离线环境下运行。",
+          "price": "待核实，原文未明确说明。",
+          "region": "待核实，原文未明确说明。",
+          "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+          "category": "其他",
+          "beginner": {
+            "title": "EmbeddingGemma for Biomedicine 初识指南",
+            "summary": "这是一个专为医疗AI设计的轻量级嵌入模型，能帮助开发者在本地或离线环境中处理多种医学数据类型。",
+            "one": "将医学图像、临床文本和单细胞数据整合到一个共享空间中，便于构建私有化应用。",
+            "example": "设想一位医生使用该模型，在医院内部网络上搜索与患者症状相关的影像资料和病历记录，无需上传敏感信息至云端服务器。",
+            "level": "技术进阶",
+            "changes": [
+              "基于Gemma 4架构构建",
+              "支持医学图像、临床文本和单细胞数据的统一嵌入"
+            ],
+            "requirements": {
+              "编程要求": "待核实，原文未明确说明。",
+              "安装要求": "待核实，原文未明确说明。",
+              "费用": "待核实，原文未明确说明。",
+              "语言": "待核实，原文未明确说明。",
+              "地区": "待核实，原文未明确说明。"
+            },
+            "terms": [
+              [
+                "EmbeddingGemma for Biomedicine",
+                "基于Gemma 4架构构建的开放嵌入模型，用于医疗AI领域。"
+              ],
+              [
+                "检索增强生成（RAG）",
+                "结合外部知识库进行实时信息提取和推理的技术方法。"
+              ]
+            ]
+          },
+          "id": "c55ac896ce09",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "original": "Introducing EmbeddingGemma for Biomedicine",
+          "source": "Google AI",
+          "date": "2026-12-18T01:00:00+08:00",
+          "art": "abstract",
+          "eventId": "",
+          "glossarySources": {},
+          "detail": {
+            "status": "ok",
+            "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+            "sourceLabel": "Google AI",
+            "published": "2026-12-18",
+            "translatedAt": "2026-12-21",
+            "blocks": [
+              {
+                "t": "lead",
+                "v": "Google DeepMind今日发布了EmbeddingGemma for Biomedicine，这是一个专为医疗AI开发者设计的轻量级多模态嵌入模型。"
+              },
+              {
+                "t": "p",
+                "v": "该模型统一了医学图像、临床文本和单细胞数据，使其能够在共享嵌入空间中进行搜索、分类等应用开发，并支持私有化部署需求。"
+              },
+              {
+                "t": "note",
+                "v": "示例演示仅供理解参考，不构成实际产品或服务。"
+              },
+              {
+                "t": "note",
+                "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Phonon：更小更强的本地文本转语音模型",
+          "summary": "Gradium于2026年10月发布了开源文本转语音系统Phonon，该系列模型无需服务器和网络支持即可运行。最新发布的三个小型模型相比之前的31M参数版本大幅缩小了体积（从10.3M到2.7M参数），同时保持了较高的语音合成质量。",
+          "term": "Gradium Phonon",
+          "definition": "Gradium开发的开源文本转语音系统，能够在本地设备上运行而无需网络支持。最新发布的三个小型模型相比之前的版本大幅缩小了体积，但依然保持高质量的语音输出能力。",
+          "advice": "Phonon系列模型特别适合资源受限的设备使用，如微控制器、可穿戴设备和浏览器等。通过Hugging Face Hub可以获取这些开源模型，并在遵守许可证的情况下进行研究或非商业用途的应用开发。",
+          "price": "待核实，原文未明确说明。",
+          "region": "待核实，原文未明确说明。",
+          "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+          "category": "学习与办公",
+          "beginner": {
+            "title": "Phonon：本地运行的文本转语音解决方案",
+            "summary": "Phonon是Gradium开发的一套开源文本转语音模型，可以在没有服务器和网络支持的情况下在本地设备上运行。最新发布的三个小型版本相比之前的大型模型大幅缩小了体积，同时保持了较高的语音合成质量。",
+            "one": "Phonon的核心优势在于其极小的尺寸和本地运行能力。这些模型不需要连接到任何服务器或网络即可工作，非常适合资源有限的环境使用。",
+            "example": "设想你正在开发一款离线车载助手应用，在隧道或其他无信号区域也能正常运作。这时你可以选择在设备上预装Phonon 6.8M模型，并通过语音合成功能生成导航提示和交互式对话内容。",
+            "level": "技术进阶",
+            "changes": [
+              "参数量大幅减少，从10.3M降至2.7M",
+              "使用了更少、更窄的骨干层结构",
+              "采用了新的编解码器解码器设计"
+            ],
+            "requirements": {
+              "编程要求": "待核实，原文未明确说明。",
+              "安装要求": "待核实，原文未明确说明。",
+              "费用": "待核实，原文未明确说明。",
+              "语言": "待核实，原文未明确说明。",
+              "地区": "待核实，原文未明确说明。"
+            },
+            "terms": [
+              [
+                "Gradium Phonon",
+                "由Gradium开发的开源文本转语音系统，能够在本地设备上运行而无需网络支持。"
+              ],
+              [
+                "盲测比较",
+                "一种不告知参与者具体使用的是哪个模型的测试方法，用于客观评估不同TTS系统的性能差异。"
+              ],
+              [
+                "Elo评分",
+                "一种基于Bradley-Terry模型计算出的排名系统，数值越高表示语音质量越好（例如1563 Elo vs 1512 Elo）。"
+              ],
+              [
+                "RTF",
+                "实时因子，衡量TTS模型生成速度与真实时间的比例关系。数值越大表示生成速度越快（如175x RTF意味着计算能力可以产生相当于真实时间175倍的语音输出）。"
+              ]
+            ]
+          },
+          "id": "b8d15c129b89",
+          "url": "https://huggingface.co/blog/phonon-small",
+          "original": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "source": "Hugging Face",
+          "date": "2026-12-15T08:00:00+08:00",
+          "art": "abstract",
+          "eventId": "",
+          "glossarySources": {},
+          "detail": {
+            "status": "ok",
+            "sourceUrl": "https://huggingface.co/blog/phonon-small",
+            "sourceLabel": "Hugging Face",
+            "published": "2026-12-15",
+            "translatedAt": "2026-12-21",
+            "blocks": [
+              {
+                "t": "lead",
+                "v": "Gradium于2026年10月发布了开源文本转语音系统Phonon，该系列模型无需服务器和网络支持即可运行。最新发布的三个小型版本相比之前的大型模型大幅缩小了体积，同时保持了较高的语音合成质量。"
+              },
+              {
+                "t": "p",
+                "v": "Phonon 4.5M、6.8M和13M是Gradium推出的三款更小的英语文本转语音模型，它们分别具有9种内置声音、任意自定义克隆声音或生成声音的功能。这些变化使模型体积大幅减小的同时保持了较高的语音合成质量。"
+              },
+              {
+                "t": "p",
+                "v": "在盲测比较中，Phonon 13M模型表现优异，在硬句子（数字、日期、货币和人名等）上的错误率比之前的31M版本更低，并且声音听起来更自然。具体来说，在硬句子测试中，Phonon 13M的单词错误率为1.83%，而旧版为2.08%。"
+              },
+              {
+                "t": "p",
+                "v": "这些小型模型特别适合在资源受限的设备上运行，如微控制器、可穿戴设备和浏览器等。它们能够在本地生成高质量的声音输出，并且不需要网络连接支持。"
+              },
+              {
+                "t": "note",
+                "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+              }
+            ]
+          }
+        },
+        {
+          "title": "科学家如何真正使用人工智能：新数据揭示应用现状",
+          "summary": "谷歌、DeepMind与麻省理工学院合作，分析了超过100万次科学AI交互记录。研究发现，大多数科研人员通过AI节省了大量时间，并能处理以前无法解决的复杂问题。",
+          "term": "AI在科学研究中的实际应用情况",
+          "definition": "根据新数据，科学家广泛使用人工智能工具来辅助各种研究任务，包括生成假设、编写代码和分析数据等。这项研究揭示了AI如何影响科学发现过程以及科研人员对它的依赖程度。",
+          "advice": "基于调查结果，建议开发更专业的AI基准测试与审核工具，并加强研究人员的AI评估培训，以确保AI生成的想法能够在实际中得到验证。",
+          "price": "待核实，原文未明确说明。",
+          "region": "待核实，原文未明确说明。",
+          "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+          "category": "其他",
+          "beginner": {
+            "title": "人工智能在科研中的实际应用",
+            "summary": "这项研究通过分析大量科学AI交互记录和调查全球科学家，揭示了AI如何被用于解决复杂问题并节省时间。尽管AI工具已被广泛采用，但不同学科领域的使用率存在差异。",
+            "one": "科学家利用AI来辅助生成假设、编写代码以及进行数据分析等任务，从而提高研究效率。例如，在生物学领域，AI可以帮助预测蛋白质结构或天气预报模型的优化。",
+            "example": "设想一位生物学家正在研究一种新的基因序列，他使用AI工具快速分析数据并提出可能的解释，这使他能够将更多时间投入到实验验证上，而不是手动处理大量信息。",
+            "level": "技术进阶",
+            "changes": [
+              "科学家报告通过AI平均每周节省8小时的时间，并将其重新投入研究中。",
+              "三分之二的受访者表示他们现在可以追求以前认为不切实际或无法实现的问题。"
+            ],
+            "requirements": {
+              "编程要求": "待核实，原文未明确说明。",
+              "安装要求": "待核实，原文未明确说明。",
+              "费用": "待核实，原文未明确说明。",
+              "语言": "待核实，原文未明确说明。",
+              "地区": "待核实，原文未明确说明。"
+            },
+            "terms": [
+              [
+                "AI在科学领域的实际应用",
+                "根据新数据，科学家广泛使用人工智能工具来辅助各种研究任务，并报告了显著的时间节省和新的发现机会。"
+              ],
+              [
+                "跨学科见解的获取",
+                "通过AI连接不同学科的思想，加速科学突破的可能性。"
+              ]
+            ]
+          },
+          "id": "3681d10be001",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "original": "How scientists really use AI, according to new data",
+          "source": "Google AI",
+          "date": "2026-12-15T23:00:00+08:00",
+          "art": "abstract",
+          "eventId": "",
+          "glossarySources": {},
+          "detail": {
+            "status": "ok",
+            "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+            "sourceLabel": "Google AI",
+            "published": "2026-12-15",
+            "translatedAt": "2026-12-21",
+            "blocks": [
+              {
+                "t": "lead",
+                "v": "谷歌、DeepMind与麻省理工学院的一项新研究分析了超过100万次科学AI交互记录和全球科学家的反馈。结果显示，大多数科研人员通过AI节省了大量时间，并能处理以前无法解决的问题。"
+              },
+              {
+                "t": "p",
+                "v": "近80%使用AI的研究者报告称每周平均节省约8小时的时间，他们将这些时间重新投入到研究中去。此外，三分之二的受访者表示现在能够探索过去认为不切实际或无法实现的问题。"
+              },
+              {
+                "t": "p",
+                "v": "在跨学科方面，AI帮助科学家获得新的见解（74%），设定更宏伟的目标（69%）以及拓宽研究范围（66%）。当AI能够连接不同领域的思想时，它能加速科学突破。"
+              },
+              {
+                "t": "note",
+                "v": "值得注意的是，尽管AI在科学领域被广泛应用，但不同学科的采用率存在差异：计算机科学和数学等更正式、计算密集型的领域使用率高达80%，而一些实验性较强的领域如药理学则较低。"
+              },
+              {
+                "t": "p",
+                "v": "科学家们并非依赖单一用途的人工智能工具，而是结合通用聊天机器人与专业领域的特定工具来完成不同的任务。例如，在生命科学中使用AlphaFold 2和3等工具进行蛋白质结构预测。"
+              },
+              {
+                "t": "note",
+                "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+              }
+            ]
+          }
+        },
+        {
+          "title": "第三方AI评估目录：72家机构的公开承诺与合作模式",
+          "summary": "本文介绍了Third-Party AI Evaluator Rolodex，这是一个交互式目录，收录了72家参与AI评估的组织。这些组织涵盖不同专业领域、合作方式和公开承诺内容。通过该目录可以查询各机构的评估能力、模型权重获取情况以及披露政策等信息。",
+          "term": "第三方AI评估",
+          "definition": "指由非模型开发者的外部机构对人工智能系统进行的专业性评估，包括安全性测试、性能分析和潜在风险识别等工作。",
+          "advice": "建议开发者在选择评估伙伴时优先考虑具有相关领域专业背景的第三方机构，并关注其披露政策。同时提醒用户注意评估结果可能存在的局限性，特别是对于未明确说明的语言或地区特定情况。",
+          "price": "待核实，原文未明确说明。",
+          "region": "待核实，原文未明确说明。",
+          "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+          "category": "其他",
+          "beginner": {
+            "title": "新手版：第三方AI评估基础指南",
+            "summary": "本文为初学者提供关于第三方AI评估的基本概念介绍，帮助理解其在人工智能安全性和可靠性方面的作用。重点解释了评估目录的功能和使用方法。",
+            "one": "Third-Party AI Evaluator Rolodex是一个收录72家参与AI评估机构信息的交互式目录，它展示了这些组织的专业领域、合作模式以及公开承诺等内容。该资源旨在帮助开发者和公共部门找到合适的评估伙伴，并了解各机构的能力范围。",
+            "example": "设想一位人工智能开发者想要测试其新模型在特定语言环境下的表现情况。通过访问Third-Party AI Evaluator Rolodex，他可以查询具有相关语言能力的评估机构信息，查看他们过往的工作案例和披露政策，从而做出更明智的选择。",
+            "level": "技术进阶",
+            "changes": [
+              "发布方表示该目录包含72家组织的信息",
+              "这些组织涵盖不同专业领域、合作方式和公开承诺内容"
+            ],
+            "requirements": {
+              "编程要求": "待核实，原文未明确说明。",
+              "安装要求": "待核实，原文未明确说明。",
+              "费用": "待核实，原文未明确说明。",
+              "语言": "待核实，原文未明确说明。",
+              "地区": "待核实，原文未明确说明。"
+            },
+            "terms": [
+              [
+                "AI模型开发者",
+                "指人工智能系统或模型的原始创建者"
+              ],
+              [
+                "嵌入式评估",
+                "指研究人员获得开发者的内部系统、文档和人员访问权限进行的专业性评估"
+              ]
+            ]
+          },
+          "id": "995fb32450b5",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "original": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "source": "Hugging Face",
+          "date": "2026-12-17T08:00:00+08:00",
+          "art": "abstract",
+          "eventId": "",
+          "glossarySources": {},
+          "detail": {
+            "status": "ok",
+            "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+            "sourceLabel": "Hugging Face",
+            "published": "2026-12-17",
+            "translatedAt": "2026-12-21",
+            "blocks": [
+              {
+                "t": "lead",
+                "v": "本文介绍了Third-Party AI Evaluator Rolodex，这是一个交互式目录，收录了72家参与AI评估的组织。这些组织涵盖不同专业领域、合作方式和公开承诺内容。通过该目录可以查询各机构的评估能力、模型权重获取情况以及披露政策等信息。"
+              },
+              {
+                "t": "p",
+                "v": "第三方评估为人工智能系统提供了外部监督，对于在部署前后评估其安全性和可靠性具有重要作用。随着开放权重模型、公共基准和开源评估工具的日益普及，更广泛的社区研究人员能够对模型能力进行评估，调查潜在危害，并针对不同的部署环境制定相应的防护措施。"
+              },
+              {
+                "t": "p",
+                "v": "基于与EvalEval联盟的合作以及近期评估者会议的讨论，我们分析了评估生态系统中获取前沿模型权限的情况、所评估的风险范围，以及开放性评估基础设施在扩大参与和促进公众监督方面的作用。"
+              },
+              {
+                "t": "note",
+                "v": "值得注意的是，虽然目录包含了72家组织的信息，但原文并未明确说明这些组织的具体合作模式或公开承诺的内容细节。因此，在整理过程中只能基于发布方提供的信息进行概括性描述。"
+              },
+              {
+                "t": "note",
+                "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+              }
+            ]
+          }
+        },
+        {
+          "title": "从6000万AI互动中我们学到的三件事",
+          "summary": "通过对6000万次匿名交互数据的分析，这份报告揭示了人工智能如何重塑全球工作、学习和日常生活。年轻用户是主要驱动力，AI工具正渗透到各行各业的任务执行中，并在家庭管理方面展现出广泛应用。",
+          "term": "AI互动数据分析",
+          "definition": "通过对大量人工智能交互数据进行统计和模式识别，研究人们使用AI工具的行为习惯、应用场景及效果趋势，从而得出关于AI普及程度和技术应用广度的客观结论。这种方法有助于理解人工智能对社会经济的实际影响，并为产品开发提供用户行为参考。",
+          "advice": "这份报告强调了年轻群体在推动全球AI采用中的关键作用，以及AI工具如何帮助完成日常任务和工作相关活动。对于开发者而言，这意味着需要关注不同年龄段用户的使用习惯差异，同时考虑互联网接入不均的问题以促进更广泛的采纳。",
+          "price": "待核实，原文未明确说明。",
+          "region": "待核实，原文未明确说明。",
+          "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+          "category": "其他",
+          "beginner": {
+            "title": "人工智能互动数据分析入门指南",
+            "summary": "这份报告通过分析6000万次全球AI交互数据，揭示了人工智能在工作、学习和日常生活中的实际应用情况。研究显示年轻用户是主要采用者，而AI工具正帮助完成各种任务。",
+            "one": "该报告基于对大量匿名交互数据的分析，展示了人工智能如何改变人们的工作方式、学习习惯以及日常生活的管理方法。通过这些数据分析，我们可以了解不同年龄段人群使用AI的习惯差异，以及AI在各行各业中的实际应用情况。",
+            "example": "设想一个场景：一位大学生正在准备课程论文，他决定尝试使用AI工具来帮助完成写作任务。这反映了报告中提到的年轻用户如何利用AI进行学习和工作辅助的情况。",
+            "level": "技术进阶",
+            "changes": [
+              "年轻成年人（18-34岁）在全球范围内以两倍于其他年龄段的速度采用人工智能，特别是在互联网接入较好的地区。",
+              "超过90%的职业使用人工智能完成写作、数据分析等常见任务，这表明AI工具正在各行各业中普及应用。"
+            ],
+            "requirements": {
+              "编程要求": "待核实，原文未明确说明。",
+              "安装要求": "待核实，原文未明确说明。",
+              "费用": "待核实，原文未明确说明。",
+              "语言": "待核实，原文未明确说明。",
+              "地区": "待核实，原文未明确说明。"
+            },
+            "terms": [
+              [
+                "AI互动数据分析",
+                "通过对大量人工智能交互数据进行统计和模式识别，研究人们使用AI工具的行为习惯、应用场景及效果趋势"
+              ],
+              [
+                "年轻成年人采用率",
+                "报告指出18-34岁年龄段的人口在全球范围内以两倍于其他年龄段的速度采用人工智能技术"
+              ],
+              [
+                "全球AI互动数据分析",
+                "该报告基于对6000万次匿名交互数据的分析，揭示了人工智能在工作、学习和日常生活中的实际应用情况"
+              ],
+              [
+                "互联网接入",
+                "报告强调互联网连接是影响全球AI采用的主要因素"
+              ]
+            ]
+          },
+          "id": "c5aed2515ead",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "original": "3 things we learned from 60 million AI interactions",
+          "source": "Google AI",
+          "date": "2026-12-15T22:00:00+08:00",
+          "art": "abstract",
+          "eventId": "",
+          "glossarySources": {},
+          "detail": {
+            "status": "ok",
+            "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+            "sourceLabel": "Google AI",
+            "published": "2026-12-15",
+            "translatedAt": "2026-12-21",
+            "blocks": [
+              {
+                "t": "lead",
+                "v": "通过对6000万次匿名交互数据的分析，这份报告揭示了人工智能如何重塑全球工作、学习和日常生活。年轻用户是主要驱动力，而AI工具正帮助完成各种任务。"
+              },
+              {
+                "t": "p",
+                "v": "研究显示，在超过90%的职业中，人们使用人工智能来辅助写作、数据分析以及规划项目等常见任务。这表明AI技术正在各行各业中迅速普及应用。"
+              },
+              {
+                "t": "note",
+                "v": "值得注意的是，虽然AI在工作领域的采用率较高，但其在家庭生活中的应用同样广泛，包括家务管理、车辆维修和烹饪指导等方面。"
+              },
+              {
+                "t": "p",
+                "v": "报告还指出，非工作相关的AI互动中，九成的对话集中在日常活动上，如语言学习、娱乐休闲以及解决实际问题等。这反映了人工智能在个人生活中的实用价值。"
+              },
+              {
+                "t": "note",
+                "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Gemini Titanium：前沿网络安全模型助力防御",
+          "summary": "Gemini Titanium 是谷歌 DeepMind 推出的尖端网络安全模型，专为防御性任务设计。它在漏洞发现、渗透测试和威胁分析等方面表现出卓越性能，并通过 Fairwind Beacon 计划提供给经过严格审核的合作伙伴使用。",
+          "term": "AI-powered cyber defense",
+          "definition": "人工智能驱动的网络安全防御是指利用先进的机器学习模型来自动化检测、预防和应对网络攻击的技术。这种技术能够处理大规模数据，识别复杂模式，并快速响应新型威胁。",
+          "advice": "对于普通用户而言，AI 驱动的网络安全工具可能过于专业且需要特定环境才能使用；而对于企业安全团队来说，这些工具可以显著提升防御效率和准确性，但需确保其与现有系统兼容并接受适当培训。",
+          "price": "待核实，原文未明确说明。",
+          "region": "待核实，原文未明确说明。",
+          "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+          "category": "其他",
+          "beginner": {
+            "title": "Gemini Titanium 初探：网络安全的未来引擎",
+            "summary": "作为谷歌最新推出的尖端模型，Titanium 在漏洞发现、渗透测试和威胁分析等领域展现出卓越性能。它通过自动化工具帮助安全团队更高效地识别和修复系统漏洞。",
+            "one": "Gemini Titanium 是一款专为网络安全设计的人工智能模型，旨在提供前沿的防御能力。它的主要用途是辅助安全专家进行漏洞挖掘、渗透测试以及威胁溯源等复杂任务。",
+            "example": "设想一个场景：某企业的安全团队使用 Gemini Titanium 来分析其内部系统日志。通过输入大量历史攻击数据和当前系统的运行状态，Titanium 能够快速识别出潜在的入侵迹象，并提供可能的漏洞位置及修复建议。",
+            "level": "技术进阶",
+            "changes": [
+              "Enhanced vulnerability discovery: Found 5x more verified vulnerabilities in Chromium's C++ codebase than competing models.",
+              "Superior root-cause reasoning: Identified cross-component flaws that earlier models missed, including previously unknown vulnerabilities."
+            ],
+            "requirements": {
+              "编程要求": "待核实，原文未明确说明。",
+              "安装要求": "待核实，原文未明确说明。",
+              "费用": "待核实，原文未明确说明。",
+              "语言": "待核实，原文未明确说明。",
+              "地区": "待核实，原文未明确说明。"
+            },
+            "terms": [
+              [
+                "AI-powered cyber defense",
+                "人工智能驱动的网络安全防御是指利用先进的机器学习模型来自动化检测、预防和应对网络攻击的技术。"
+              ],
+              [
+                "Zero-day vulnerability",
+                "零日漏洞指在软件发布后尚未被发现或修补的安全缺陷，通常由最新形式的恶意软件利用。"
+              ]
+            ]
+          },
+          "id": "ebba7d7b1d91",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "original": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google AI",
+          "date": "2026-12-17T00:00:00+08:00",
+          "art": "abstract",
+          "eventId": "",
+          "glossarySources": {},
+          "detail": {
+            "status": "ok",
+            "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+            "sourceLabel": "Google AI",
+            "published": "2026-12-17",
+            "translatedAt": "2026-12-21",
+            "blocks": [
+              {
+                "t": "lead",
+                "v": "Gemini Titanium 是谷歌 DeepMind 推出的一款尖端网络安全模型，旨在应对日益增长的人工智能辅助网络攻击威胁。"
+              },
+              {
+                "t": "p",
+                "v": "该模型通过 Fairwind Beacon 计划提供给经过严格审核的合作伙伴使用，包括安全研究人员和企业防御团队。其核心优势在于能够在复杂的渗透测试环境中发现并分析深层次的安全漏洞。"
+              },
+              {
+                "t": "note",
+                "v": "例如，在 Chrome 的多进程 C++ 代码库中进行测试时，Titanium 成功发现了超过 100 个未知漏洞，并生成了高质量的补丁以修复这些漏洞。"
+              },
+              {
+                "t": "note",
+                "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+              }
+            ]
+          }
+        }
+      ],
+      "generation": {
+        "model": "deepseek-r1:8b",
+        "automatic": true,
+        "humanReviewed": false,
+        "windowStart": "2026-12-14T08:00:00+08:00",
+        "windowEnd": "2026-12-21T08:00:00+08:00",
+        "sourceHealth": {
+          "Google AI": {
+            "status": "ok",
+            "inWindow": 9,
+            "usable": 9
+          },
+          "Hugging Face": {
+            "status": "ok",
+            "inWindow": 12,
+            "usable": 11
+          }
+        }
+      },
+      "groups": [
+        {
+          "primaryId": "e5453592470c",
+          "reports": [
+            {
+              "title": "谷歌财经App上线iOS平台 助力实时投资管理",
+              "summary": "谷歌今日正式推出其财经应用的iOS版本，全球用户可通过苹果设备享受更便捷的投资跟踪服务。新应用提供实时市场数据、即时洞察功能以及自动同步的跨平台投资组合管理。",
+              "term": "Google Finance App",
+              "definition": "一款由谷歌开发的移动应用程序，旨在为用户提供金融市场信息和投资工具。它最初在Android平台上推出，现在扩展到iOS设备，并提供了实时股票行情、投资组合跟踪等功能。",
+              "advice": "作为一款免费应用，建议用户充分利用其提供的实时数据和AI分析功能来辅助投资决策。但请注意，该应用的功能基于谷歌的服务，可能不适用于所有地区的金融市场。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "新手入门指南：如何使用谷歌财经App管理投资？",
+                "summary": "这款应用专为希望跟踪和理解自己投资组合的新手设计。通过简单的界面，您可以轻松创建并监控您的资产配置情况。",
+                "one": "Google Finance App是一款集成了实时市场数据、投资组合管理和AI驱动洞察的工具。它允许用户在移动设备上查看股票价格变动，并提供即时分析以帮助做出投资决策。",
+                "example": "设想您是一名刚开始接触股市的学生，想要跟踪几支感兴趣的科技股。使用谷歌财经App，您可以轻松创建一个包含这些股票的投资组合，并实时监控它们的价格变化和相关新闻动态。",
+                "level": "技术进阶",
+                "changes": [
+                  "实时市场数据功能让用户能够即时了解股票价格变动情况。",
+                  "投资组合同步特性确保在手机、平板或电脑上都能查看最新的资产配置信息。"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "Market Trends",
+                    "市场趋势"
+                  ],
+                  [
+                    "Stock Comparison",
+                    "股票比较"
+                  ]
+                ]
+              },
+              "id": "e5453592470c",
+              "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+              "original": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+              "source": "Google AI",
+              "date": "2026-12-18T01:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+                "sourceLabel": "Google AI",
+                "published": "2026-12-18",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "谷歌今日正式推出其财经应用的iOS版本，为全球用户提供了一个全新的投资管理工具。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "新发布的Google Finance App在iOS平台上提供了实时市场数据功能，用户可以随时跟踪股票价格变动并获取即时分析。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "值得注意的是，该应用的AI洞察功能能够回答用户的金融问题，并提供相关网页链接作为参考信息。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "1e8315f87eba",
+          "reports": [
+            {
+              "title": "Diffusers.js：在浏览器中本地运行扩散模型生成图像、视频和音乐",
+              "summary": "Diffusers.js 是一个 JavaScript 库，能够在您的浏览器中直接运行先进的扩散模型。无需服务器或 API 密钥，所有操作都在您自己的设备上完成，包括图像生成与编辑、短视频制作以及音乐创作。",
+              "term": "WebGPU",
+              "definition": "一种基于 GPU 的并行计算标准，允许在网页环境中利用高性能图形处理器进行加速计算。",
+              "advice": "Diffusers.js 使用 WebGPU 技术实现本地 GPU 加速，无需服务器支持。开发者可以通过调用 `from_pretrained` 和 pipeline 方法来使用预训练模型生成图像、视频或音乐。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。通过 npm 安装或从 CDN 引入库文件，首次运行会下载模型权重并缓存到本地设备。",
+              "category": "图像与视频",
+              "beginner": {
+                "title": "Diffusers.js：在浏览器中本地运行扩散模型生成图像、视频和音乐",
+                "summary": "Diffusers.js 是一个 JavaScript 库，能够在您的设备上直接运行先进的扩散模型。无需服务器或 API 密钥，所有操作都在您自己的设备完成。",
+                "one": "Diffusers.js 的主要用途是在浏览器中本地运行扩散模型，进行图像生成与编辑、短视频制作以及音乐创作等任务。",
+                "example": "假设你想在网页上实现一个简单的图像生成功能，你可以使用 Diffusers.js 调用 Bonsai Image 模型，通过 `from_pretrained` 加载模型，然后传入提示词（prompt）来生成图像，并将结果展示在页面上。",
+                "level": "技术进阶",
+                "changes": [
+                  "Diffusers.js 使用 WebGPU 技术实现本地 GPU 加速，无需服务器支持。开发者可以通过调用 `from_pretrained` 和 pipeline 方法快速集成扩散模型到现有项目中。",
+                  "它支持多种模型格式（如 safetensors、GGUF 等），并能直接从 Hugging Face Hub 加载预训练模型。",
+                  "Diffusers.js 的 API 与 PyTorch 类似，便于熟悉 Python 扩散模型的开发者快速上手。"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "通过 npm 安装或从 CDN 引入库文件，首次运行会下载模型权重并缓存到本地设备",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "WebGPU",
+                    "一种基于 GPU 的并行计算标准，允许在网页环境中利用高性能图形处理器进行加速计算。"
+                  ],
+                  [
+                    "LoRA",
+                    "低秩适应（Low-Rank Adaptation）技术，用于微调大型预训练模型的一种方法，可以减少所需的参数量和计算资源。"
+                  ]
+                ]
+              },
+              "id": "1e8315f87eba",
+              "url": "https://huggingface.co/blog/diffusersjs",
+              "original": "Introducing Diffusers.js: local image, video and music generation in your browser",
+              "source": "Hugging Face",
+              "date": "2026-12-15T08:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://huggingface.co/blog/diffusersjs",
+                "sourceLabel": "Hugging Face",
+                "published": "2026-12-15",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "Diffusers.js 是一个 JavaScript 库，能够在您的浏览器中直接运行先进的扩散模型。无需服务器或 API 密钥，所有操作都在您自己的设备上完成，包括图像生成与编辑、短视频制作以及音乐创作。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "Diffusers.js 支持八种不同的模型家族：Qwen-Image 2.1、FLUX.3 Klein、Ideogram 4.6 等用于图像生成和编辑；Wan 2.1 用于视频制作；ACE-Step 1.5 XL Turbo 用于音乐创作。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "该库通过 WebGPU 技术实现了 GPU 加速，并提供了与 PyTorch 类似的 API 接口，便于开发者快速上手和集成到现有项目中。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "Diffusers.js 需要浏览器支持 WebGPU，建议使用 Chrome 或 Edge 浏览器，并可能需要启用实验性功能 chrome://flags/#enable-unsafe-webgpu 来获得最佳性能。首次运行会下载模型权重并缓存到本地设备中。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "Diffusers.js 是一个预览版库，其 API 可能会在后续版本中发生变化。开发者在使用时建议指定确切的版本号以确保稳定性。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "c55ac896ce09",
+          "reports": [
+            {
+              "title": "EmbeddingGemma 医疗生物嵌入模型发布",
+              "summary": "Google DeepMind 推出的 EmbeddingGemma for Biomedicine 是一个开放、轻量级的多模态嵌入模型，专为医疗AI开发者和研究人员设计。该模型统一了医学图像、临床文本和单细胞数据，支持私有部署、离线搜索与检索增强生成（RAG）应用开发。",
+              "term": "EmbeddingGemma for Biomedicine",
+              "definition": "基于Gemma 4架构构建的开放嵌入模型，用于医疗AI领域。它将医学图像、临床文本和单细胞数据映射到共享嵌入空间中，帮助开发者构建私有化部署的应用。",
+              "advice": "该模型适用于需要处理多模态医疗数据并保持隐私的研究场景，支持在医院服务器或完全离线环境下运行。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "EmbeddingGemma for Biomedicine 初识指南",
+                "summary": "这是一个专为医疗AI设计的轻量级嵌入模型，能帮助开发者在本地或离线环境中处理多种医学数据类型。",
+                "one": "将医学图像、临床文本和单细胞数据整合到一个共享空间中，便于构建私有化应用。",
+                "example": "设想一位医生使用该模型，在医院内部网络上搜索与患者症状相关的影像资料和病历记录，无需上传敏感信息至云端服务器。",
+                "level": "技术进阶",
+                "changes": [
+                  "基于Gemma 4架构构建",
+                  "支持医学图像、临床文本和单细胞数据的统一嵌入"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "EmbeddingGemma for Biomedicine",
+                    "基于Gemma 4架构构建的开放嵌入模型，用于医疗AI领域。"
+                  ],
+                  [
+                    "检索增强生成（RAG）",
+                    "结合外部知识库进行实时信息提取和推理的技术方法。"
+                  ]
+                ]
+              },
+              "id": "c55ac896ce09",
+              "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+              "original": "Introducing EmbeddingGemma for Biomedicine",
+              "source": "Google AI",
+              "date": "2026-12-18T01:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+                "sourceLabel": "Google AI",
+                "published": "2026-12-18",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "Google DeepMind今日发布了EmbeddingGemma for Biomedicine，这是一个专为医疗AI开发者设计的轻量级多模态嵌入模型。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "该模型统一了医学图像、临床文本和单细胞数据，使其能够在共享嵌入空间中进行搜索、分类等应用开发，并支持私有化部署需求。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "示例演示仅供理解参考，不构成实际产品或服务。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "b8d15c129b89",
+          "reports": [
+            {
+              "title": "Phonon：更小更强的本地文本转语音模型",
+              "summary": "Gradium于2026年10月发布了开源文本转语音系统Phonon，该系列模型无需服务器和网络支持即可运行。最新发布的三个小型模型相比之前的31M参数版本大幅缩小了体积（从10.3M到2.7M参数），同时保持了较高的语音合成质量。",
+              "term": "Gradium Phonon",
+              "definition": "Gradium开发的开源文本转语音系统，能够在本地设备上运行而无需网络支持。最新发布的三个小型模型相比之前的版本大幅缩小了体积，但依然保持高质量的语音输出能力。",
+              "advice": "Phonon系列模型特别适合资源受限的设备使用，如微控制器、可穿戴设备和浏览器等。通过Hugging Face Hub可以获取这些开源模型，并在遵守许可证的情况下进行研究或非商业用途的应用开发。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "学习与办公",
+              "beginner": {
+                "title": "Phonon：本地运行的文本转语音解决方案",
+                "summary": "Phonon是Gradium开发的一套开源文本转语音模型，可以在没有服务器和网络支持的情况下在本地设备上运行。最新发布的三个小型版本相比之前的大型模型大幅缩小了体积，同时保持了较高的语音合成质量。",
+                "one": "Phonon的核心优势在于其极小的尺寸和本地运行能力。这些模型不需要连接到任何服务器或网络即可工作，非常适合资源有限的环境使用。",
+                "example": "设想你正在开发一款离线车载助手应用，在隧道或其他无信号区域也能正常运作。这时你可以选择在设备上预装Phonon 6.8M模型，并通过语音合成功能生成导航提示和交互式对话内容。",
+                "level": "技术进阶",
+                "changes": [
+                  "参数量大幅减少，从10.3M降至2.7M",
+                  "使用了更少、更窄的骨干层结构",
+                  "采用了新的编解码器解码器设计"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "Gradium Phonon",
+                    "由Gradium开发的开源文本转语音系统，能够在本地设备上运行而无需网络支持。"
+                  ],
+                  [
+                    "盲测比较",
+                    "一种不告知参与者具体使用的是哪个模型的测试方法，用于客观评估不同TTS系统的性能差异。"
+                  ],
+                  [
+                    "Elo评分",
+                    "一种基于Bradley-Terry模型计算出的排名系统，数值越高表示语音质量越好（例如1563 Elo vs 1512 Elo）。"
+                  ],
+                  [
+                    "RTF",
+                    "实时因子，衡量TTS模型生成速度与真实时间的比例关系。数值越大表示生成速度越快（如175x RTF意味着计算能力可以产生相当于真实时间175倍的语音输出）。"
+                  ]
+                ]
+              },
+              "id": "b8d15c129b89",
+              "url": "https://huggingface.co/blog/phonon-small",
+              "original": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+              "source": "Hugging Face",
+              "date": "2026-12-15T08:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://huggingface.co/blog/phonon-small",
+                "sourceLabel": "Hugging Face",
+                "published": "2026-12-15",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "Gradium于2026年10月发布了开源文本转语音系统Phonon，该系列模型无需服务器和网络支持即可运行。最新发布的三个小型版本相比之前的大型模型大幅缩小了体积，同时保持了较高的语音合成质量。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "Phonon 4.5M、6.8M和13M是Gradium推出的三款更小的英语文本转语音模型，它们分别具有9种内置声音、任意自定义克隆声音或生成声音的功能。这些变化使模型体积大幅减小的同时保持了较高的语音合成质量。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "在盲测比较中，Phonon 13M模型表现优异，在硬句子（数字、日期、货币和人名等）上的错误率比之前的31M版本更低，并且声音听起来更自然。具体来说，在硬句子测试中，Phonon 13M的单词错误率为1.83%，而旧版为2.08%。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "这些小型模型特别适合在资源受限的设备上运行，如微控制器、可穿戴设备和浏览器等。它们能够在本地生成高质量的声音输出，并且不需要网络连接支持。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "3681d10be001",
+          "reports": [
+            {
+              "title": "科学家如何真正使用人工智能：新数据揭示应用现状",
+              "summary": "谷歌、DeepMind与麻省理工学院合作，分析了超过100万次科学AI交互记录。研究发现，大多数科研人员通过AI节省了大量时间，并能处理以前无法解决的复杂问题。",
+              "term": "AI在科学研究中的实际应用情况",
+              "definition": "根据新数据，科学家广泛使用人工智能工具来辅助各种研究任务，包括生成假设、编写代码和分析数据等。这项研究揭示了AI如何影响科学发现过程以及科研人员对它的依赖程度。",
+              "advice": "基于调查结果，建议开发更专业的AI基准测试与审核工具，并加强研究人员的AI评估培训，以确保AI生成的想法能够在实际中得到验证。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "人工智能在科研中的实际应用",
+                "summary": "这项研究通过分析大量科学AI交互记录和调查全球科学家，揭示了AI如何被用于解决复杂问题并节省时间。尽管AI工具已被广泛采用，但不同学科领域的使用率存在差异。",
+                "one": "科学家利用AI来辅助生成假设、编写代码以及进行数据分析等任务，从而提高研究效率。例如，在生物学领域，AI可以帮助预测蛋白质结构或天气预报模型的优化。",
+                "example": "设想一位生物学家正在研究一种新的基因序列，他使用AI工具快速分析数据并提出可能的解释，这使他能够将更多时间投入到实验验证上，而不是手动处理大量信息。",
+                "level": "技术进阶",
+                "changes": [
+                  "科学家报告通过AI平均每周节省8小时的时间，并将其重新投入研究中。",
+                  "三分之二的受访者表示他们现在可以追求以前认为不切实际或无法实现的问题。"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "AI在科学领域的实际应用",
+                    "根据新数据，科学家广泛使用人工智能工具来辅助各种研究任务，并报告了显著的时间节省和新的发现机会。"
+                  ],
+                  [
+                    "跨学科见解的获取",
+                    "通过AI连接不同学科的思想，加速科学突破的可能性。"
+                  ]
+                ]
+              },
+              "id": "3681d10be001",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+              "original": "How scientists really use AI, according to new data",
+              "source": "Google AI",
+              "date": "2026-12-15T23:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+                "sourceLabel": "Google AI",
+                "published": "2026-12-15",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "谷歌、DeepMind与麻省理工学院的一项新研究分析了超过100万次科学AI交互记录和全球科学家的反馈。结果显示，大多数科研人员通过AI节省了大量时间，并能处理以前无法解决的问题。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "近80%使用AI的研究者报告称每周平均节省约8小时的时间，他们将这些时间重新投入到研究中去。此外，三分之二的受访者表示现在能够探索过去认为不切实际或无法实现的问题。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "在跨学科方面，AI帮助科学家获得新的见解（74%），设定更宏伟的目标（69%）以及拓宽研究范围（66%）。当AI能够连接不同领域的思想时，它能加速科学突破。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "值得注意的是，尽管AI在科学领域被广泛应用，但不同学科的采用率存在差异：计算机科学和数学等更正式、计算密集型的领域使用率高达80%，而一些实验性较强的领域如药理学则较低。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "科学家们并非依赖单一用途的人工智能工具，而是结合通用聊天机器人与专业领域的特定工具来完成不同的任务。例如，在生命科学中使用AlphaFold 2和3等工具进行蛋白质结构预测。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "995fb32450b5",
+          "reports": [
+            {
+              "title": "第三方AI评估目录：72家机构的公开承诺与合作模式",
+              "summary": "本文介绍了Third-Party AI Evaluator Rolodex，这是一个交互式目录，收录了72家参与AI评估的组织。这些组织涵盖不同专业领域、合作方式和公开承诺内容。通过该目录可以查询各机构的评估能力、模型权重获取情况以及披露政策等信息。",
+              "term": "第三方AI评估",
+              "definition": "指由非模型开发者的外部机构对人工智能系统进行的专业性评估，包括安全性测试、性能分析和潜在风险识别等工作。",
+              "advice": "建议开发者在选择评估伙伴时优先考虑具有相关领域专业背景的第三方机构，并关注其披露政策。同时提醒用户注意评估结果可能存在的局限性，特别是对于未明确说明的语言或地区特定情况。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "新手版：第三方AI评估基础指南",
+                "summary": "本文为初学者提供关于第三方AI评估的基本概念介绍，帮助理解其在人工智能安全性和可靠性方面的作用。重点解释了评估目录的功能和使用方法。",
+                "one": "Third-Party AI Evaluator Rolodex是一个收录72家参与AI评估机构信息的交互式目录，它展示了这些组织的专业领域、合作模式以及公开承诺等内容。该资源旨在帮助开发者和公共部门找到合适的评估伙伴，并了解各机构的能力范围。",
+                "example": "设想一位人工智能开发者想要测试其新模型在特定语言环境下的表现情况。通过访问Third-Party AI Evaluator Rolodex，他可以查询具有相关语言能力的评估机构信息，查看他们过往的工作案例和披露政策，从而做出更明智的选择。",
+                "level": "技术进阶",
+                "changes": [
+                  "发布方表示该目录包含72家组织的信息",
+                  "这些组织涵盖不同专业领域、合作方式和公开承诺内容"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "AI模型开发者",
+                    "指人工智能系统或模型的原始创建者"
+                  ],
+                  [
+                    "嵌入式评估",
+                    "指研究人员获得开发者的内部系统、文档和人员访问权限进行的专业性评估"
+                  ]
+                ]
+              },
+              "id": "995fb32450b5",
+              "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+              "original": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+              "source": "Hugging Face",
+              "date": "2026-12-17T08:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+                "sourceLabel": "Hugging Face",
+                "published": "2026-12-17",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "本文介绍了Third-Party AI Evaluator Rolodex，这是一个交互式目录，收录了72家参与AI评估的组织。这些组织涵盖不同专业领域、合作方式和公开承诺内容。通过该目录可以查询各机构的评估能力、模型权重获取情况以及披露政策等信息。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "第三方评估为人工智能系统提供了外部监督，对于在部署前后评估其安全性和可靠性具有重要作用。随着开放权重模型、公共基准和开源评估工具的日益普及，更广泛的社区研究人员能够对模型能力进行评估，调查潜在危害，并针对不同的部署环境制定相应的防护措施。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "基于与EvalEval联盟的合作以及近期评估者会议的讨论，我们分析了评估生态系统中获取前沿模型权限的情况、所评估的风险范围，以及开放性评估基础设施在扩大参与和促进公众监督方面的作用。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "值得注意的是，虽然目录包含了72家组织的信息，但原文并未明确说明这些组织的具体合作模式或公开承诺的内容细节。因此，在整理过程中只能基于发布方提供的信息进行概括性描述。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "c5aed2515ead",
+          "reports": [
+            {
+              "title": "从6000万AI互动中我们学到的三件事",
+              "summary": "通过对6000万次匿名交互数据的分析，这份报告揭示了人工智能如何重塑全球工作、学习和日常生活。年轻用户是主要驱动力，AI工具正渗透到各行各业的任务执行中，并在家庭管理方面展现出广泛应用。",
+              "term": "AI互动数据分析",
+              "definition": "通过对大量人工智能交互数据进行统计和模式识别，研究人们使用AI工具的行为习惯、应用场景及效果趋势，从而得出关于AI普及程度和技术应用广度的客观结论。这种方法有助于理解人工智能对社会经济的实际影响，并为产品开发提供用户行为参考。",
+              "advice": "这份报告强调了年轻群体在推动全球AI采用中的关键作用，以及AI工具如何帮助完成日常任务和工作相关活动。对于开发者而言，这意味着需要关注不同年龄段用户的使用习惯差异，同时考虑互联网接入不均的问题以促进更广泛的采纳。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "人工智能互动数据分析入门指南",
+                "summary": "这份报告通过分析6000万次全球AI交互数据，揭示了人工智能在工作、学习和日常生活中的实际应用情况。研究显示年轻用户是主要采用者，而AI工具正帮助完成各种任务。",
+                "one": "该报告基于对大量匿名交互数据的分析，展示了人工智能如何改变人们的工作方式、学习习惯以及日常生活的管理方法。通过这些数据分析，我们可以了解不同年龄段人群使用AI的习惯差异，以及AI在各行各业中的实际应用情况。",
+                "example": "设想一个场景：一位大学生正在准备课程论文，他决定尝试使用AI工具来帮助完成写作任务。这反映了报告中提到的年轻用户如何利用AI进行学习和工作辅助的情况。",
+                "level": "技术进阶",
+                "changes": [
+                  "年轻成年人（18-34岁）在全球范围内以两倍于其他年龄段的速度采用人工智能，特别是在互联网接入较好的地区。",
+                  "超过90%的职业使用人工智能完成写作、数据分析等常见任务，这表明AI工具正在各行各业中普及应用。"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "AI互动数据分析",
+                    "通过对大量人工智能交互数据进行统计和模式识别，研究人们使用AI工具的行为习惯、应用场景及效果趋势"
+                  ],
+                  [
+                    "年轻成年人采用率",
+                    "报告指出18-34岁年龄段的人口在全球范围内以两倍于其他年龄段的速度采用人工智能技术"
+                  ],
+                  [
+                    "全球AI互动数据分析",
+                    "该报告基于对6000万次匿名交互数据的分析，揭示了人工智能在工作、学习和日常生活中的实际应用情况"
+                  ],
+                  [
+                    "互联网接入",
+                    "报告强调互联网连接是影响全球AI采用的主要因素"
+                  ]
+                ]
+              },
+              "id": "c5aed2515ead",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+              "original": "3 things we learned from 60 million AI interactions",
+              "source": "Google AI",
+              "date": "2026-12-15T22:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+                "sourceLabel": "Google AI",
+                "published": "2026-12-15",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "通过对6000万次匿名交互数据的分析，这份报告揭示了人工智能如何重塑全球工作、学习和日常生活。年轻用户是主要驱动力，而AI工具正帮助完成各种任务。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "研究显示，在超过90%的职业中，人们使用人工智能来辅助写作、数据分析以及规划项目等常见任务。这表明AI技术正在各行各业中迅速普及应用。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "值得注意的是，虽然AI在工作领域的采用率较高，但其在家庭生活中的应用同样广泛，包括家务管理、车辆维修和烹饪指导等方面。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "报告还指出，非工作相关的AI互动中，九成的对话集中在日常活动上，如语言学习、娱乐休闲以及解决实际问题等。这反映了人工智能在个人生活中的实用价值。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "ebba7d7b1d91",
+          "reports": [
+            {
+              "title": "Gemini Titanium：前沿网络安全模型助力防御",
+              "summary": "Gemini Titanium 是谷歌 DeepMind 推出的尖端网络安全模型，专为防御性任务设计。它在漏洞发现、渗透测试和威胁分析等方面表现出卓越性能，并通过 Fairwind Beacon 计划提供给经过严格审核的合作伙伴使用。",
+              "term": "AI-powered cyber defense",
+              "definition": "人工智能驱动的网络安全防御是指利用先进的机器学习模型来自动化检测、预防和应对网络攻击的技术。这种技术能够处理大规模数据，识别复杂模式，并快速响应新型威胁。",
+              "advice": "对于普通用户而言，AI 驱动的网络安全工具可能过于专业且需要特定环境才能使用；而对于企业安全团队来说，这些工具可以显著提升防御效率和准确性，但需确保其与现有系统兼容并接受适当培训。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "Gemini Titanium 初探：网络安全的未来引擎",
+                "summary": "作为谷歌最新推出的尖端模型，Titanium 在漏洞发现、渗透测试和威胁分析等领域展现出卓越性能。它通过自动化工具帮助安全团队更高效地识别和修复系统漏洞。",
+                "one": "Gemini Titanium 是一款专为网络安全设计的人工智能模型，旨在提供前沿的防御能力。它的主要用途是辅助安全专家进行漏洞挖掘、渗透测试以及威胁溯源等复杂任务。",
+                "example": "设想一个场景：某企业的安全团队使用 Gemini Titanium 来分析其内部系统日志。通过输入大量历史攻击数据和当前系统的运行状态，Titanium 能够快速识别出潜在的入侵迹象，并提供可能的漏洞位置及修复建议。",
+                "level": "技术进阶",
+                "changes": [
+                  "Enhanced vulnerability discovery: Found 5x more verified vulnerabilities in Chromium's C++ codebase than competing models.",
+                  "Superior root-cause reasoning: Identified cross-component flaws that earlier models missed, including previously unknown vulnerabilities."
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "AI-powered cyber defense",
+                    "人工智能驱动的网络安全防御是指利用先进的机器学习模型来自动化检测、预防和应对网络攻击的技术。"
+                  ],
+                  [
+                    "Zero-day vulnerability",
+                    "零日漏洞指在软件发布后尚未被发现或修补的安全缺陷，通常由最新形式的恶意软件利用。"
+                  ]
+                ]
+              },
+              "id": "ebba7d7b1d91",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+              "original": "Advancing frontier cyber defense with Gemini Titanium",
+              "source": "Google AI",
+              "date": "2026-12-17T00:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "sourceLabel": "Google AI",
+                "published": "2026-12-17",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "Gemini Titanium 是谷歌 DeepMind 推出的一款尖端网络安全模型，旨在应对日益增长的人工智能辅助网络攻击威胁。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "该模型通过 Fairwind Beacon 计划提供给经过严格审核的合作伙伴使用，包括安全研究人员和企业防御团队。其核心优势在于能够在复杂的渗透测试环境中发现并分析深层次的安全漏洞。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "例如，在 Chrome 的多进程 C++ 代码库中进行测试时，Titanium 成功发现了超过 100 个未知漏洞，并生成了高质量的补丁以修复这些漏洞。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        }
+      ],
+      "demoGroups": [
+        {
+          "primaryId": "e5453592470c",
+          "reports": [
+            {
+              "title": "谷歌财经App上线iOS平台 助力实时投资管理",
+              "summary": "谷歌今日正式推出其财经应用的iOS版本，全球用户可通过苹果设备享受更便捷的投资跟踪服务。新应用提供实时市场数据、即时洞察功能以及自动同步的跨平台投资组合管理。",
+              "term": "Google Finance App",
+              "definition": "一款由谷歌开发的移动应用程序，旨在为用户提供金融市场信息和投资工具。它最初在Android平台上推出，现在扩展到iOS设备，并提供了实时股票行情、投资组合跟踪等功能。",
+              "advice": "作为一款免费应用，建议用户充分利用其提供的实时数据和AI分析功能来辅助投资决策。但请注意，该应用的功能基于谷歌的服务，可能不适用于所有地区的金融市场。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "新手入门指南：如何使用谷歌财经App管理投资？",
+                "summary": "这款应用专为希望跟踪和理解自己投资组合的新手设计。通过简单的界面，您可以轻松创建并监控您的资产配置情况。",
+                "one": "Google Finance App是一款集成了实时市场数据、投资组合管理和AI驱动洞察的工具。它允许用户在移动设备上查看股票价格变动，并提供即时分析以帮助做出投资决策。",
+                "example": "设想您是一名刚开始接触股市的学生，想要跟踪几支感兴趣的科技股。使用谷歌财经App，您可以轻松创建一个包含这些股票的投资组合，并实时监控它们的价格变化和相关新闻动态。",
+                "level": "技术进阶",
+                "changes": [
+                  "实时市场数据功能让用户能够即时了解股票价格变动情况。",
+                  "投资组合同步特性确保在手机、平板或电脑上都能查看最新的资产配置信息。"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "Market Trends",
+                    "市场趋势"
+                  ],
+                  [
+                    "Stock Comparison",
+                    "股票比较"
+                  ]
+                ]
+              },
+              "id": "e5453592470c",
+              "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+              "original": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+              "source": "Google AI",
+              "date": "2026-12-18T01:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+                "sourceLabel": "Google AI",
+                "published": "2026-12-18",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "谷歌今日正式推出其财经应用的iOS版本，为全球用户提供了一个全新的投资管理工具。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "新发布的Google Finance App在iOS平台上提供了实时市场数据功能，用户可以随时跟踪股票价格变动并获取即时分析。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "值得注意的是，该应用的AI洞察功能能够回答用户的金融问题，并提供相关网页链接作为参考信息。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            },
+            {
+              "title": "谷歌财经App上线iOS平台 助力实时投资管理",
+              "summary": "谷歌今日正式推出其财经应用的iOS版本，全球用户可通过苹果设备享受更便捷的投资跟踪服务。新应用提供实时市场数据、即时洞察功能以及自动同步的跨平台投资组合管理。",
+              "term": "Google Finance App",
+              "definition": "一款由谷歌开发的移动应用程序，旨在为用户提供金融市场信息和投资工具。它最初在Android平台上推出，现在扩展到iOS设备，并提供了实时股票行情、投资组合跟踪等功能。",
+              "advice": "作为一款免费应用，建议用户充分利用其提供的实时数据和AI分析功能来辅助投资决策。但请注意，该应用的功能基于谷歌的服务，可能不适用于所有地区的金融市场。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "新手入门指南：如何使用谷歌财经App管理投资？",
+                "summary": "这款应用专为希望跟踪和理解自己投资组合的新手设计。通过简单的界面，您可以轻松创建并监控您的资产配置情况。",
+                "one": "Google Finance App是一款集成了实时市场数据、投资组合管理和AI驱动洞察的工具。它允许用户在移动设备上查看股票价格变动，并提供即时分析以帮助做出投资决策。",
+                "example": "设想您是一名刚开始接触股市的学生，想要跟踪几支感兴趣的科技股。使用谷歌财经App，您可以轻松创建一个包含这些股票的投资组合，并实时监控它们的价格变化和相关新闻动态。",
+                "level": "技术进阶",
+                "changes": [
+                  "实时市场数据功能让用户能够即时了解股票价格变动情况。",
+                  "投资组合同步特性确保在手机、平板或电脑上都能查看最新的资产配置信息。"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "Market Trends",
+                    "市场趋势"
+                  ],
+                  [
+                    "Stock Comparison",
+                    "股票比较"
+                  ]
+                ]
+              },
+              "id": "e5453592470c-demo",
+              "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/?utm_source=preview",
+              "original": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+              "source": "Google AI",
+              "date": "2026-12-18T01:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+                "sourceLabel": "Google AI",
+                "published": "2026-12-18",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "谷歌今日正式推出其财经应用的iOS版本，为全球用户提供了一个全新的投资管理工具。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "新发布的Google Finance App在iOS平台上提供了实时市场数据功能，用户可以随时跟踪股票价格变动并获取即时分析。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "值得注意的是，该应用的AI洞察功能能够回答用户的金融问题，并提供相关网页链接作为参考信息。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              },
+              "demo": true
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "1e8315f87eba",
+          "reports": [
+            {
+              "title": "Diffusers.js：在浏览器中本地运行扩散模型生成图像、视频和音乐",
+              "summary": "Diffusers.js 是一个 JavaScript 库，能够在您的浏览器中直接运行先进的扩散模型。无需服务器或 API 密钥，所有操作都在您自己的设备上完成，包括图像生成与编辑、短视频制作以及音乐创作。",
+              "term": "WebGPU",
+              "definition": "一种基于 GPU 的并行计算标准，允许在网页环境中利用高性能图形处理器进行加速计算。",
+              "advice": "Diffusers.js 使用 WebGPU 技术实现本地 GPU 加速，无需服务器支持。开发者可以通过调用 `from_pretrained` 和 pipeline 方法来使用预训练模型生成图像、视频或音乐。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。通过 npm 安装或从 CDN 引入库文件，首次运行会下载模型权重并缓存到本地设备。",
+              "category": "图像与视频",
+              "beginner": {
+                "title": "Diffusers.js：在浏览器中本地运行扩散模型生成图像、视频和音乐",
+                "summary": "Diffusers.js 是一个 JavaScript 库，能够在您的设备上直接运行先进的扩散模型。无需服务器或 API 密钥，所有操作都在您自己的设备完成。",
+                "one": "Diffusers.js 的主要用途是在浏览器中本地运行扩散模型，进行图像生成与编辑、短视频制作以及音乐创作等任务。",
+                "example": "假设你想在网页上实现一个简单的图像生成功能，你可以使用 Diffusers.js 调用 Bonsai Image 模型，通过 `from_pretrained` 加载模型，然后传入提示词（prompt）来生成图像，并将结果展示在页面上。",
+                "level": "技术进阶",
+                "changes": [
+                  "Diffusers.js 使用 WebGPU 技术实现本地 GPU 加速，无需服务器支持。开发者可以通过调用 `from_pretrained` 和 pipeline 方法快速集成扩散模型到现有项目中。",
+                  "它支持多种模型格式（如 safetensors、GGUF 等），并能直接从 Hugging Face Hub 加载预训练模型。",
+                  "Diffusers.js 的 API 与 PyTorch 类似，便于熟悉 Python 扩散模型的开发者快速上手。"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "通过 npm 安装或从 CDN 引入库文件，首次运行会下载模型权重并缓存到本地设备",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "WebGPU",
+                    "一种基于 GPU 的并行计算标准，允许在网页环境中利用高性能图形处理器进行加速计算。"
+                  ],
+                  [
+                    "LoRA",
+                    "低秩适应（Low-Rank Adaptation）技术，用于微调大型预训练模型的一种方法，可以减少所需的参数量和计算资源。"
+                  ]
+                ]
+              },
+              "id": "1e8315f87eba",
+              "url": "https://huggingface.co/blog/diffusersjs",
+              "original": "Introducing Diffusers.js: local image, video and music generation in your browser",
+              "source": "Hugging Face",
+              "date": "2026-12-15T08:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://huggingface.co/blog/diffusersjs",
+                "sourceLabel": "Hugging Face",
+                "published": "2026-12-15",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "Diffusers.js 是一个 JavaScript 库，能够在您的浏览器中直接运行先进的扩散模型。无需服务器或 API 密钥，所有操作都在您自己的设备上完成，包括图像生成与编辑、短视频制作以及音乐创作。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "Diffusers.js 支持八种不同的模型家族：Qwen-Image 2.1、FLUX.3 Klein、Ideogram 4.6 等用于图像生成和编辑；Wan 2.1 用于视频制作；ACE-Step 1.5 XL Turbo 用于音乐创作。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "该库通过 WebGPU 技术实现了 GPU 加速，并提供了与 PyTorch 类似的 API 接口，便于开发者快速上手和集成到现有项目中。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "Diffusers.js 需要浏览器支持 WebGPU，建议使用 Chrome 或 Edge 浏览器，并可能需要启用实验性功能 chrome://flags/#enable-unsafe-webgpu 来获得最佳性能。首次运行会下载模型权重并缓存到本地设备中。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "Diffusers.js 是一个预览版库，其 API 可能会在后续版本中发生变化。开发者在使用时建议指定确切的版本号以确保稳定性。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "c55ac896ce09",
+          "reports": [
+            {
+              "title": "EmbeddingGemma 医疗生物嵌入模型发布",
+              "summary": "Google DeepMind 推出的 EmbeddingGemma for Biomedicine 是一个开放、轻量级的多模态嵌入模型，专为医疗AI开发者和研究人员设计。该模型统一了医学图像、临床文本和单细胞数据，支持私有部署、离线搜索与检索增强生成（RAG）应用开发。",
+              "term": "EmbeddingGemma for Biomedicine",
+              "definition": "基于Gemma 4架构构建的开放嵌入模型，用于医疗AI领域。它将医学图像、临床文本和单细胞数据映射到共享嵌入空间中，帮助开发者构建私有化部署的应用。",
+              "advice": "该模型适用于需要处理多模态医疗数据并保持隐私的研究场景，支持在医院服务器或完全离线环境下运行。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "EmbeddingGemma for Biomedicine 初识指南",
+                "summary": "这是一个专为医疗AI设计的轻量级嵌入模型，能帮助开发者在本地或离线环境中处理多种医学数据类型。",
+                "one": "将医学图像、临床文本和单细胞数据整合到一个共享空间中，便于构建私有化应用。",
+                "example": "设想一位医生使用该模型，在医院内部网络上搜索与患者症状相关的影像资料和病历记录，无需上传敏感信息至云端服务器。",
+                "level": "技术进阶",
+                "changes": [
+                  "基于Gemma 4架构构建",
+                  "支持医学图像、临床文本和单细胞数据的统一嵌入"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "EmbeddingGemma for Biomedicine",
+                    "基于Gemma 4架构构建的开放嵌入模型，用于医疗AI领域。"
+                  ],
+                  [
+                    "检索增强生成（RAG）",
+                    "结合外部知识库进行实时信息提取和推理的技术方法。"
+                  ]
+                ]
+              },
+              "id": "c55ac896ce09",
+              "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+              "original": "Introducing EmbeddingGemma for Biomedicine",
+              "source": "Google AI",
+              "date": "2026-12-18T01:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+                "sourceLabel": "Google AI",
+                "published": "2026-12-18",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "Google DeepMind今日发布了EmbeddingGemma for Biomedicine，这是一个专为医疗AI开发者设计的轻量级多模态嵌入模型。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "该模型统一了医学图像、临床文本和单细胞数据，使其能够在共享嵌入空间中进行搜索、分类等应用开发，并支持私有化部署需求。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "示例演示仅供理解参考，不构成实际产品或服务。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "b8d15c129b89",
+          "reports": [
+            {
+              "title": "Phonon：更小更强的本地文本转语音模型",
+              "summary": "Gradium于2026年10月发布了开源文本转语音系统Phonon，该系列模型无需服务器和网络支持即可运行。最新发布的三个小型模型相比之前的31M参数版本大幅缩小了体积（从10.3M到2.7M参数），同时保持了较高的语音合成质量。",
+              "term": "Gradium Phonon",
+              "definition": "Gradium开发的开源文本转语音系统，能够在本地设备上运行而无需网络支持。最新发布的三个小型模型相比之前的版本大幅缩小了体积，但依然保持高质量的语音输出能力。",
+              "advice": "Phonon系列模型特别适合资源受限的设备使用，如微控制器、可穿戴设备和浏览器等。通过Hugging Face Hub可以获取这些开源模型，并在遵守许可证的情况下进行研究或非商业用途的应用开发。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "学习与办公",
+              "beginner": {
+                "title": "Phonon：本地运行的文本转语音解决方案",
+                "summary": "Phonon是Gradium开发的一套开源文本转语音模型，可以在没有服务器和网络支持的情况下在本地设备上运行。最新发布的三个小型版本相比之前的大型模型大幅缩小了体积，同时保持了较高的语音合成质量。",
+                "one": "Phonon的核心优势在于其极小的尺寸和本地运行能力。这些模型不需要连接到任何服务器或网络即可工作，非常适合资源有限的环境使用。",
+                "example": "设想你正在开发一款离线车载助手应用，在隧道或其他无信号区域也能正常运作。这时你可以选择在设备上预装Phonon 6.8M模型，并通过语音合成功能生成导航提示和交互式对话内容。",
+                "level": "技术进阶",
+                "changes": [
+                  "参数量大幅减少，从10.3M降至2.7M",
+                  "使用了更少、更窄的骨干层结构",
+                  "采用了新的编解码器解码器设计"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "Gradium Phonon",
+                    "由Gradium开发的开源文本转语音系统，能够在本地设备上运行而无需网络支持。"
+                  ],
+                  [
+                    "盲测比较",
+                    "一种不告知参与者具体使用的是哪个模型的测试方法，用于客观评估不同TTS系统的性能差异。"
+                  ],
+                  [
+                    "Elo评分",
+                    "一种基于Bradley-Terry模型计算出的排名系统，数值越高表示语音质量越好（例如1563 Elo vs 1512 Elo）。"
+                  ],
+                  [
+                    "RTF",
+                    "实时因子，衡量TTS模型生成速度与真实时间的比例关系。数值越大表示生成速度越快（如175x RTF意味着计算能力可以产生相当于真实时间175倍的语音输出）。"
+                  ]
+                ]
+              },
+              "id": "b8d15c129b89",
+              "url": "https://huggingface.co/blog/phonon-small",
+              "original": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+              "source": "Hugging Face",
+              "date": "2026-12-15T08:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://huggingface.co/blog/phonon-small",
+                "sourceLabel": "Hugging Face",
+                "published": "2026-12-15",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "Gradium于2026年10月发布了开源文本转语音系统Phonon，该系列模型无需服务器和网络支持即可运行。最新发布的三个小型版本相比之前的大型模型大幅缩小了体积，同时保持了较高的语音合成质量。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "Phonon 4.5M、6.8M和13M是Gradium推出的三款更小的英语文本转语音模型，它们分别具有9种内置声音、任意自定义克隆声音或生成声音的功能。这些变化使模型体积大幅减小的同时保持了较高的语音合成质量。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "在盲测比较中，Phonon 13M模型表现优异，在硬句子（数字、日期、货币和人名等）上的错误率比之前的31M版本更低，并且声音听起来更自然。具体来说，在硬句子测试中，Phonon 13M的单词错误率为1.83%，而旧版为2.08%。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "这些小型模型特别适合在资源受限的设备上运行，如微控制器、可穿戴设备和浏览器等。它们能够在本地生成高质量的声音输出，并且不需要网络连接支持。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "3681d10be001",
+          "reports": [
+            {
+              "title": "科学家如何真正使用人工智能：新数据揭示应用现状",
+              "summary": "谷歌、DeepMind与麻省理工学院合作，分析了超过100万次科学AI交互记录。研究发现，大多数科研人员通过AI节省了大量时间，并能处理以前无法解决的复杂问题。",
+              "term": "AI在科学研究中的实际应用情况",
+              "definition": "根据新数据，科学家广泛使用人工智能工具来辅助各种研究任务，包括生成假设、编写代码和分析数据等。这项研究揭示了AI如何影响科学发现过程以及科研人员对它的依赖程度。",
+              "advice": "基于调查结果，建议开发更专业的AI基准测试与审核工具，并加强研究人员的AI评估培训，以确保AI生成的想法能够在实际中得到验证。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "人工智能在科研中的实际应用",
+                "summary": "这项研究通过分析大量科学AI交互记录和调查全球科学家，揭示了AI如何被用于解决复杂问题并节省时间。尽管AI工具已被广泛采用，但不同学科领域的使用率存在差异。",
+                "one": "科学家利用AI来辅助生成假设、编写代码以及进行数据分析等任务，从而提高研究效率。例如，在生物学领域，AI可以帮助预测蛋白质结构或天气预报模型的优化。",
+                "example": "设想一位生物学家正在研究一种新的基因序列，他使用AI工具快速分析数据并提出可能的解释，这使他能够将更多时间投入到实验验证上，而不是手动处理大量信息。",
+                "level": "技术进阶",
+                "changes": [
+                  "科学家报告通过AI平均每周节省8小时的时间，并将其重新投入研究中。",
+                  "三分之二的受访者表示他们现在可以追求以前认为不切实际或无法实现的问题。"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "AI在科学领域的实际应用",
+                    "根据新数据，科学家广泛使用人工智能工具来辅助各种研究任务，并报告了显著的时间节省和新的发现机会。"
+                  ],
+                  [
+                    "跨学科见解的获取",
+                    "通过AI连接不同学科的思想，加速科学突破的可能性。"
+                  ]
+                ]
+              },
+              "id": "3681d10be001",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+              "original": "How scientists really use AI, according to new data",
+              "source": "Google AI",
+              "date": "2026-12-15T23:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+                "sourceLabel": "Google AI",
+                "published": "2026-12-15",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "谷歌、DeepMind与麻省理工学院的一项新研究分析了超过100万次科学AI交互记录和全球科学家的反馈。结果显示，大多数科研人员通过AI节省了大量时间，并能处理以前无法解决的问题。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "近80%使用AI的研究者报告称每周平均节省约8小时的时间，他们将这些时间重新投入到研究中去。此外，三分之二的受访者表示现在能够探索过去认为不切实际或无法实现的问题。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "在跨学科方面，AI帮助科学家获得新的见解（74%），设定更宏伟的目标（69%）以及拓宽研究范围（66%）。当AI能够连接不同领域的思想时，它能加速科学突破。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "值得注意的是，尽管AI在科学领域被广泛应用，但不同学科的采用率存在差异：计算机科学和数学等更正式、计算密集型的领域使用率高达80%，而一些实验性较强的领域如药理学则较低。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "科学家们并非依赖单一用途的人工智能工具，而是结合通用聊天机器人与专业领域的特定工具来完成不同的任务。例如，在生命科学中使用AlphaFold 2和3等工具进行蛋白质结构预测。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "995fb32450b5",
+          "reports": [
+            {
+              "title": "第三方AI评估目录：72家机构的公开承诺与合作模式",
+              "summary": "本文介绍了Third-Party AI Evaluator Rolodex，这是一个交互式目录，收录了72家参与AI评估的组织。这些组织涵盖不同专业领域、合作方式和公开承诺内容。通过该目录可以查询各机构的评估能力、模型权重获取情况以及披露政策等信息。",
+              "term": "第三方AI评估",
+              "definition": "指由非模型开发者的外部机构对人工智能系统进行的专业性评估，包括安全性测试、性能分析和潜在风险识别等工作。",
+              "advice": "建议开发者在选择评估伙伴时优先考虑具有相关领域专业背景的第三方机构，并关注其披露政策。同时提醒用户注意评估结果可能存在的局限性，特别是对于未明确说明的语言或地区特定情况。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "新手版：第三方AI评估基础指南",
+                "summary": "本文为初学者提供关于第三方AI评估的基本概念介绍，帮助理解其在人工智能安全性和可靠性方面的作用。重点解释了评估目录的功能和使用方法。",
+                "one": "Third-Party AI Evaluator Rolodex是一个收录72家参与AI评估机构信息的交互式目录，它展示了这些组织的专业领域、合作模式以及公开承诺等内容。该资源旨在帮助开发者和公共部门找到合适的评估伙伴，并了解各机构的能力范围。",
+                "example": "设想一位人工智能开发者想要测试其新模型在特定语言环境下的表现情况。通过访问Third-Party AI Evaluator Rolodex，他可以查询具有相关语言能力的评估机构信息，查看他们过往的工作案例和披露政策，从而做出更明智的选择。",
+                "level": "技术进阶",
+                "changes": [
+                  "发布方表示该目录包含72家组织的信息",
+                  "这些组织涵盖不同专业领域、合作方式和公开承诺内容"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "AI模型开发者",
+                    "指人工智能系统或模型的原始创建者"
+                  ],
+                  [
+                    "嵌入式评估",
+                    "指研究人员获得开发者的内部系统、文档和人员访问权限进行的专业性评估"
+                  ]
+                ]
+              },
+              "id": "995fb32450b5",
+              "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+              "original": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+              "source": "Hugging Face",
+              "date": "2026-12-17T08:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+                "sourceLabel": "Hugging Face",
+                "published": "2026-12-17",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "本文介绍了Third-Party AI Evaluator Rolodex，这是一个交互式目录，收录了72家参与AI评估的组织。这些组织涵盖不同专业领域、合作方式和公开承诺内容。通过该目录可以查询各机构的评估能力、模型权重获取情况以及披露政策等信息。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "第三方评估为人工智能系统提供了外部监督，对于在部署前后评估其安全性和可靠性具有重要作用。随着开放权重模型、公共基准和开源评估工具的日益普及，更广泛的社区研究人员能够对模型能力进行评估，调查潜在危害，并针对不同的部署环境制定相应的防护措施。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "基于与EvalEval联盟的合作以及近期评估者会议的讨论，我们分析了评估生态系统中获取前沿模型权限的情况、所评估的风险范围，以及开放性评估基础设施在扩大参与和促进公众监督方面的作用。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "值得注意的是，虽然目录包含了72家组织的信息，但原文并未明确说明这些组织的具体合作模式或公开承诺的内容细节。因此，在整理过程中只能基于发布方提供的信息进行概括性描述。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "c5aed2515ead",
+          "reports": [
+            {
+              "title": "从6000万AI互动中我们学到的三件事",
+              "summary": "通过对6000万次匿名交互数据的分析，这份报告揭示了人工智能如何重塑全球工作、学习和日常生活。年轻用户是主要驱动力，AI工具正渗透到各行各业的任务执行中，并在家庭管理方面展现出广泛应用。",
+              "term": "AI互动数据分析",
+              "definition": "通过对大量人工智能交互数据进行统计和模式识别，研究人们使用AI工具的行为习惯、应用场景及效果趋势，从而得出关于AI普及程度和技术应用广度的客观结论。这种方法有助于理解人工智能对社会经济的实际影响，并为产品开发提供用户行为参考。",
+              "advice": "这份报告强调了年轻群体在推动全球AI采用中的关键作用，以及AI工具如何帮助完成日常任务和工作相关活动。对于开发者而言，这意味着需要关注不同年龄段用户的使用习惯差异，同时考虑互联网接入不均的问题以促进更广泛的采纳。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "人工智能互动数据分析入门指南",
+                "summary": "这份报告通过分析6000万次全球AI交互数据，揭示了人工智能在工作、学习和日常生活中的实际应用情况。研究显示年轻用户是主要采用者，而AI工具正帮助完成各种任务。",
+                "one": "该报告基于对大量匿名交互数据的分析，展示了人工智能如何改变人们的工作方式、学习习惯以及日常生活的管理方法。通过这些数据分析，我们可以了解不同年龄段人群使用AI的习惯差异，以及AI在各行各业中的实际应用情况。",
+                "example": "设想一个场景：一位大学生正在准备课程论文，他决定尝试使用AI工具来帮助完成写作任务。这反映了报告中提到的年轻用户如何利用AI进行学习和工作辅助的情况。",
+                "level": "技术进阶",
+                "changes": [
+                  "年轻成年人（18-34岁）在全球范围内以两倍于其他年龄段的速度采用人工智能，特别是在互联网接入较好的地区。",
+                  "超过90%的职业使用人工智能完成写作、数据分析等常见任务，这表明AI工具正在各行各业中普及应用。"
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "AI互动数据分析",
+                    "通过对大量人工智能交互数据进行统计和模式识别，研究人们使用AI工具的行为习惯、应用场景及效果趋势"
+                  ],
+                  [
+                    "年轻成年人采用率",
+                    "报告指出18-34岁年龄段的人口在全球范围内以两倍于其他年龄段的速度采用人工智能技术"
+                  ],
+                  [
+                    "全球AI互动数据分析",
+                    "该报告基于对6000万次匿名交互数据的分析，揭示了人工智能在工作、学习和日常生活中的实际应用情况"
+                  ],
+                  [
+                    "互联网接入",
+                    "报告强调互联网连接是影响全球AI采用的主要因素"
+                  ]
+                ]
+              },
+              "id": "c5aed2515ead",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+              "original": "3 things we learned from 60 million AI interactions",
+              "source": "Google AI",
+              "date": "2026-12-15T22:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+                "sourceLabel": "Google AI",
+                "published": "2026-12-15",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "通过对6000万次匿名交互数据的分析，这份报告揭示了人工智能如何重塑全球工作、学习和日常生活。年轻用户是主要驱动力，而AI工具正帮助完成各种任务。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "研究显示，在超过90%的职业中，人们使用人工智能来辅助写作、数据分析以及规划项目等常见任务。这表明AI技术正在各行各业中迅速普及应用。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "值得注意的是，虽然AI在工作领域的采用率较高，但其在家庭生活中的应用同样广泛，包括家务管理、车辆维修和烹饪指导等方面。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "报告还指出，非工作相关的AI互动中，九成的对话集中在日常活动上，如语言学习、娱乐休闲以及解决实际问题等。这反映了人工智能在个人生活中的实用价值。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        },
+        {
+          "primaryId": "ebba7d7b1d91",
+          "reports": [
+            {
+              "title": "Gemini Titanium：前沿网络安全模型助力防御",
+              "summary": "Gemini Titanium 是谷歌 DeepMind 推出的尖端网络安全模型，专为防御性任务设计。它在漏洞发现、渗透测试和威胁分析等方面表现出卓越性能，并通过 Fairwind Beacon 计划提供给经过严格审核的合作伙伴使用。",
+              "term": "AI-powered cyber defense",
+              "definition": "人工智能驱动的网络安全防御是指利用先进的机器学习模型来自动化检测、预防和应对网络攻击的技术。这种技术能够处理大规模数据，识别复杂模式，并快速响应新型威胁。",
+              "advice": "对于普通用户而言，AI 驱动的网络安全工具可能过于专业且需要特定环境才能使用；而对于企业安全团队来说，这些工具可以显著提升防御效率和准确性，但需确保其与现有系统兼容并接受适当培训。",
+              "price": "待核实，原文未明确说明。",
+              "region": "待核实，原文未明确说明。",
+              "conditions": "待核实，原文未明确说明。待核实，原文未明确说明。",
+              "category": "其他",
+              "beginner": {
+                "title": "Gemini Titanium 初探：网络安全的未来引擎",
+                "summary": "作为谷歌最新推出的尖端模型，Titanium 在漏洞发现、渗透测试和威胁分析等领域展现出卓越性能。它通过自动化工具帮助安全团队更高效地识别和修复系统漏洞。",
+                "one": "Gemini Titanium 是一款专为网络安全设计的人工智能模型，旨在提供前沿的防御能力。它的主要用途是辅助安全专家进行漏洞挖掘、渗透测试以及威胁溯源等复杂任务。",
+                "example": "设想一个场景：某企业的安全团队使用 Gemini Titanium 来分析其内部系统日志。通过输入大量历史攻击数据和当前系统的运行状态，Titanium 能够快速识别出潜在的入侵迹象，并提供可能的漏洞位置及修复建议。",
+                "level": "技术进阶",
+                "changes": [
+                  "Enhanced vulnerability discovery: Found 5x more verified vulnerabilities in Chromium's C++ codebase than competing models.",
+                  "Superior root-cause reasoning: Identified cross-component flaws that earlier models missed, including previously unknown vulnerabilities."
+                ],
+                "requirements": {
+                  "编程要求": "待核实，原文未明确说明。",
+                  "安装要求": "待核实，原文未明确说明。",
+                  "费用": "待核实，原文未明确说明。",
+                  "语言": "待核实，原文未明确说明。",
+                  "地区": "待核实，原文未明确说明。"
+                },
+                "terms": [
+                  [
+                    "AI-powered cyber defense",
+                    "人工智能驱动的网络安全防御是指利用先进的机器学习模型来自动化检测、预防和应对网络攻击的技术。"
+                  ],
+                  [
+                    "Zero-day vulnerability",
+                    "零日漏洞指在软件发布后尚未被发现或修补的安全缺陷，通常由最新形式的恶意软件利用。"
+                  ]
+                ]
+              },
+              "id": "ebba7d7b1d91",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+              "original": "Advancing frontier cyber defense with Gemini Titanium",
+              "source": "Google AI",
+              "date": "2026-12-17T00:00:00+08:00",
+              "art": "abstract",
+              "eventId": "",
+              "glossarySources": {},
+              "detail": {
+                "status": "ok",
+                "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "sourceLabel": "Google AI",
+                "published": "2026-12-17",
+                "translatedAt": "2026-12-21",
+                "blocks": [
+                  {
+                    "t": "lead",
+                    "v": "Gemini Titanium 是谷歌 DeepMind 推出的一款尖端网络安全模型，旨在应对日益增长的人工智能辅助网络攻击威胁。"
+                  },
+                  {
+                    "t": "p",
+                    "v": "该模型通过 Fairwind Beacon 计划提供给经过严格审核的合作伙伴使用，包括安全研究人员和企业防御团队。其核心优势在于能够在复杂的渗透测试环境中发现并分析深层次的安全漏洞。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "例如，在 Chrome 的多进程 C++ 代码库中进行测试时，Titanium 成功发现了超过 100 个未知漏洞，并生成了高质量的补丁以修复这些漏洞。"
+                  },
+                  {
+                    "t": "note",
+                    "v": "本地人工智能自动整理，未经人工逐段核验。场景示例用于帮助理解，具体信息以官方原文为准。"
+                  }
+                ]
+              }
+            }
+          ],
+          "sourceCount": 1,
+          "reason": "同一原文的重复链接"
+        }
+      ]
+    },
     {
       "id": "2026-W51",
       "title": "2026 年第 51 周",
