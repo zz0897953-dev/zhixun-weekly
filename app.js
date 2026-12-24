@@ -33,25 +33,61 @@ for(const name of sources)selector.add(new Option(name,name))
 selector.onchange=()=>render()
 $('.sources').textContent=(issue.items.length-issue.items.filter(a=>a.brief).length)+' 篇长文 · '+issue.items.filter(a=>a.brief).length+' 条快讯'
 if($('#coverage'))$('#coverage').textContent=activeEdition.generation?.sourceHealth && Object.values(activeEdition.generation.sourceHealth).some(x=>x.status==='failed')?'部分来源暂时无法获取。':''
+const isLatest=activeEdition.id===weeklyLibrary.currentEdition
+const pickCopy={
+ 'b0322f4778df':['机器人','在模拟器里训练，让机械臂学会抓笔'],
+ 'b9e09e746230':['通信','手机通话实时翻译，双方都不用另装应用'],
+ '3681d10be001':['科研','科学家把 AI 省下的时间用在了哪里？'],
+ '1e8315f87eba':['创作','在浏览器里直接生成和编辑图片'],
+ '59a3bc9939b0':['交互','GPT-Live-1.2 能边看视频边和你对话'],
+ 'b1fba7af952d':['技术','压缩训练记录，降低模型微调的内存占用'],
+ '062ab09e0119':['观点','AI 参与重大决策，人怎样保持独立判断？']
+}
+const leadItems=Object.keys(pickCopy).map(id=>issue.items.find(a=>a.id===id)).filter(Boolean)
+
+let picksOnly=false
+const number=n=>String(n).padStart(2,'0')
+const pickName=leadItems.length===7?'每周 TOP 7 精选':'本周精选 · '+leadItems.length+' 条'
+const rankMap=new Map(leadItems.map((a,i)=>[a.id,i+1]))
+if(leadItems.length){
+ $('.kicker b').textContent=pickName+'　/　01'
+ $('.picks h2').textContent=pickName
+ $('.pickgrid').innerHTML=leadItems.slice(1).map((a,i)=>{
+  const [label,title]=pickCopy[a.id]||[a.category,a.title]
+  return '<button data-story="'+esc(a.id)+'"><b>'+number(i+2)+'</b><small>'+esc(label)+'　/　'+esc(a.source)+'</small><strong>'+esc(title)+'</strong></button>'
+ }).join('')
+}
+$('#onlyPicks').onclick=()=>{
+ reset(false);latest=false;picksOnly=true;render()
+ $('#resetPicks').focus({preventScroll:true})
+ $('.filters').scrollIntoView({block:'start'})
+}
+$('#resetPicks').onclick=()=>{reset(false);$('.filters').scrollIntoView({block:'start'})}
+
 function render(){
  selector.hidden=only
  const q=$('input').value.trim().toLowerCase()
- $('.feature').hidden=only||!!q||activeEdition.id!=='2026-W52'||demoMode
+ $('#resetPicks').hidden=!picksOnly
+ $('.feature').hidden=picksOnly||only||!!q||activeEdition.id!=='2026-W52'||demoMode
  const savedRows=only?data():{}
- const rows=(only?Object.keys(favorites).map(k=>enrich(savedRows[k])):issue.items.map(enrich)).filter(a=>(only||!selector.value||a.source===selector.value)&&(cat==='全部'||cat===a.category)&&[a.title,a.summary,a.original,a.previousTitle||'',a.term,a.source,a.category].join(' ').toLowerCase().includes(q))
+ const rows=(only?Object.keys(favorites).map(k=>enrich(savedRows[k])):issue.items.map(enrich)).filter(a=>(!picksOnly||rankMap.has(a.id))&&(only||!selector.value||a.source===selector.value)&&(cat==='全部'||cat===a.category)&&[a.title,a.summary,a.original,a.previousTitle||'',a.term,a.source,a.category].join(' ').toLowerCase().includes(q))
  if(!only&&!latest&&activeEdition.id==='2026-W52'){
-  const front=['3681d10be001','b8d15c129b89','59a3bc9939b0']
+  const front=leadItems.map(a=>a.id)
   const rank=a=>front.includes(a.id)?front.indexOf(a.id):3
   rows.sort((a,b)=>rank(a)-rank(b))
  }
  if(latest)rows.sort((a,b)=>b.date.localeCompare(a.date))
  $('#tabs').innerHTML=cats.map(c=>'<button aria-pressed="'+(c===cat)+'" class="'+(c===cat?'on':'')+'">'+c+'</button>').join('')
  $('#home').classList.toggle('on',!only);$('#saved').classList.toggle('on',only)
- $('#heading').textContent=only?'我的收藏':q?'搜索结果':'本期资讯'
+ $('#heading').textContent=picksOnly?pickName:only?'我的收藏':q?'搜索结果':'本期资讯'
  $('#count').textContent=rows.length+' 条资讯　/　'+new Set(rows.map(a=>a.source)).size+' 个来源'
  $('#order span').textContent=latest?'最新发布':'精选优先'
  $('#order').setAttribute('aria-label',latest?'切换为精选优先':'切换为最新发布')
  $('#list').innerHTML=rows.map((a,index)=>'<article class="'+(a.id===issue.items[0]?.id?'lead':'')+'">'+'<div class="article-index" aria-hidden="true">'+String(index+1).padStart(2,'0')+'</div>'+'<div class="copy">'+info(a)+readingLevel(a)+'<h3><button data-open="'+saveKey(a)+'">'+esc(a.title)+'</button></h3><p>'+esc(a.summary)+'</p><div class="tail"><button data-open="'+saveKey(a)+'">查看详情 ↗</button>'+link(a)+'</div>'+reportsHtml(a,esc)+'</div><button class="mark" aria-label="'+(favorites[saveKey(a)]?'取消收藏':'收藏文章')+'" aria-pressed="'+!!favorites[saveKey(a)]+'" data-save="'+saveKey(a)+'">'+icon('save')+'</button></article>').join('')||'<div id="empty">'+(only&&!Object.keys(favorites).length?'还没有收藏，点击文章的书签即可保存在本机。':'暂无匹配资讯，请调整关键词或分类。')+'<br><button id="clear">查看全部资讯</button></div>'
+ if(isLatest&&!only&&!demoMode)$('#list').querySelectorAll('article').forEach((row,i)=>{
+  const n=rankMap.get(rows[i].id)
+  if(n){row.dataset.rank=n;row.querySelector('.tag').dataset.pick='TOP '+number(n)+'　'}
+ })
 }
 const reader=$('#reader')
 let current,closing=false
@@ -128,7 +164,7 @@ function show(a){
  $('#content').innerHTML=a?info(a)+'<h2 id="title">'+esc(a.title)+'</h2><small>'+esc(a.original)+'</small><h3>原文摘要</h3><p>'+esc(a.summary)+'</p><details><summary>术语解释 · '+esc(a.term)+'</summary><p>'+esc(a.definition)+'</p></details><details open><summary>应用建议</summary><p>'+esc(a.advice)+'</p></details><p>价格 · '+esc(a.price)+'<br>地区 · '+esc(a.region)+'<br>使用条件 · '+esc(a.conditions)+'</p>'+link(a)+'<small>人工智能辅助整理，具体信息请以原文为准。</small>':'<h2 id="title">关于智讯周报</h2><p>每周一早上 8 点按北京时间截取过去七天的资讯，精选长文和快讯合计最多 49 条。</p><h3>本期来源</h3><p>'+sources.map(esc).join(' · ')+'</p><p>本机运行 DeepSeek R1 8B，自动整理和复核。未经人工逐段核验，厂商说法未经独立测评。</p><p>搜索与收藏在浏览器内完成。清除站点数据会删除收藏。</p><p class="credit">界面优化采用 unslop，由 <a href="https://heydamir.design/unslop" target="_blank" rel="noopener noreferrer">Damir Sokolovsky</a> 创作，依据 CC BY 4.0 使用</p>'
  modal.showModal();modal.scrollTop=0
 }
-function reset(saved){selector.value='';only=saved;cat='全部';$('input').value='';render()}
+function reset(saved){picksOnly=false;selector.value='';only=saved;cat='全部';$('input').value='';render()}
 $('#tabs').onclick=e=>{if(e.target.tagName==='BUTTON'){cat=e.target.textContent;render();$('#tabs .on').focus({preventScroll:true})}}
 $('#order').onclick=()=>{latest=!latest;render()}
 $('#home').onclick=()=>reset(false);$('#saved').onclick=()=>reset(true)

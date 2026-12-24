@@ -129,3 +129,23 @@ html{scrollbar-gutter:stable}
 #fullread .detail-head{padding:16px 0}
 #fullread .detail-body{padding-top:22px}
 #fullread .detail-disclaimer{font-size:13px;color:var(--muted);margin-bottom:0}
+
+.feature .kicker b{letter-spacing:.4px;font-size:14px}
+.feature .kicker{flex-wrap:wrap;row-gap:6px}
+.feature .picks.wrap{width:min(1240px,88%);padding-bottom:24px}
+.pickbar{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #27313a59;padding:15px 0}
+.pickbar h2{font:700 20px Arial,"Microsoft YaHei";letter-spacing:-.4px;margin:0}
+.pickbar button,.status #resetPicks{font-size:14px;color:#21292f;padding:8px 13px;border-radius:30px;border:1px solid #23313d55}
+.pickbar button:hover,.status #resetPicks:hover{background:#21292f;color:white}
+.pickgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:3vw}
+.pickgrid button{display:grid;grid-template-columns:38px 1fr 16px;align-content:start;text-align:left;padding:17px 0 19px;gap:5px 9px;border-top:1px solid #21282d38;min-width:0;transition:color .2s}
+.pickgrid b{grid-row:1/3;font:500 25px/1.1 Consolas,monospace;color:#50585e}
+.pickgrid small{font:13px/1.5 Arial,"Microsoft YaHei";color:#41484f;overflow-wrap:anywhere}
+.pickgrid strong{grid-column:2/4;font:700 clamp(17px,1.38vw,20px)/1.5 Arial,"Microsoft YaHei";text-wrap:balance;overflow-wrap:anywhere}
+.pickgrid button:after{content:"↗";grid-column:3;grid-row:1;font-size:17px;line-height:1;transition:transform .2s}
+.pickgrid button:hover:after{transform:translate(2px,-2px)}
+.pickgrid button:hover b,.pickgrid button:hover:after{color:#a1380a}
+#list article[data-rank] .article-index{color:#ab3f12}
+#list article[data-rank] .tag:before{content:attr(data-pick);font-weight:700;color:#983709}
+@media(max-width:980px){.pickgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.feature .picks.wrap{width:90%;padding-bottom:9px}.pickgrid{grid-template-columns:1fr}.pickgrid button{padding:13px 0;grid-template-columns:29px 1fr 16px}.pickgrid b{font-size:20px}.pickbar h2{font-size:17px}.pickbar button{font-size:12px}.feature .kicker{gap:8px}.feature .kicker b{font-size:12px}.filters h2{font-size:19px}}
