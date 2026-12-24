@@ -39,3 +39,8 @@
  })
  window.addEventListener('pageshow',()=>{document.querySelectorAll('.transfer').forEach(el=>el.remove());busy=false})
 })()
+
+if(isSecureContext&&location.protocol!=='file:'&&'serviceWorker' in navigator){
+ navigator.serviceWorker.register('./weekly-sw.js').then(()=>navigator.serviceWorker.ready)
+ .then(reg=>reg.active?.postMessage('update-weekly')).catch(()=>{})
+}

@@ -149,3 +149,10 @@ html{scrollbar-gutter:stable}
 #list article[data-rank] .tag:before{content:attr(data-pick);font-weight:700;color:#983709}
 @media(max-width:980px){.pickgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.feature .picks.wrap{width:90%;padding-bottom:9px}.pickgrid{grid-template-columns:1fr}.pickgrid button{padding:13px 0;grid-template-columns:29px 1fr 16px}.pickgrid b{font-size:20px}.pickbar h2{font-size:17px}.pickbar button{font-size:12px}.feature .kicker{gap:8px}.feature .kicker b{font-size:12px}.filters h2{font-size:19px}}
+
+.litebar{background:#e1e2e4;color:#46505a;font-size:13px}
+.litebar .wrap{width:min(1240px,88%);display:flex;align-items:center;justify-content:flex-end;gap:12px;min-height:35px}
+.litebar a{color:inherit;padding:5px 0}
+.litebar a:hover,.actions a:hover{text-decoration:underline}
+.prose .within{display:inline-block;color:#202830;font-weight:bold;padding-block:12px}
+@media(max-width:760px){.litebar .wrap{width:90%;justify-content:space-between}.litebar span{display:none}}

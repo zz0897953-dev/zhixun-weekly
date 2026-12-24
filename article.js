@@ -52,6 +52,7 @@ function init(id,edition) {
   }
 
   const g=a.beginner
+  $d('.detail-disclaimer').textContent=(a.brief?'站内快讯 · 仅含要点':'站内中文整理 · 已展开详细内容')+'。AI 辅助整理，未经逐段核验。'
   if(scope===document)document.title = (g ? g.title : a.title) + ' · 智讯周报'
   $d('#article-meta').innerHTML =
     '<span class="tag t' + catsOf(a) + '">' + escD(a.category) + '</span>' + escD(a.source) +
@@ -62,16 +63,16 @@ function init(id,edition) {
   $d('#article-level').textContent = g ? g.level : '中文整理'
   const body = d.blocks.map(blockHtml).join('')
   const original = escD(a.url || '')
-  const official = /^https:\/\/[a-z0-9.-]+\//.test(a.url || '') ? '<a href="' + original + '" target="_blank" rel="noopener noreferrer">访问来源原文</a>' : ''
+  const official = /^https:\/\/[a-z0-9.-]+\//.test(a.url || '') ? '<a href="' + original + '" target="_blank" rel="noopener noreferrer">访问原文（外部网站）↗</a>' : ''
   const reviewHtml=a.review?.status==='needs_review'?'<section class="review-notice"><h2>自动复核有待核对点</h2><p>此条目仅供本地预览，当前发布程序不会将它自动上传。下列意见来自本地模型，也可能误判。</p><ul>'+a.review.issues.map(x=>'<li>'+escD(x.claim)+'<br>'+escD(x.reason)+'</li>').join('')+'</ul></section>':''
   const glossaryHtml=a.glossarySources&&Object.keys(a.glossarySources).length?'<section class="glossary-sources"><h3>术语背景来源</h3>'+Object.entries(a.glossarySources).map(([term,url])=>'<p><a href="'+escD(url)+'" target="_blank" rel="noopener noreferrer">'+escD(term)+' 官方说明</a></p>').join('')+'</section>':''
   $d('#article-body').innerHTML = reviewHtml+(g ? beginnerSections(g) : '')+glossaryHtml +
-    (a.brief?'':'<details class="advanced-reading"><summary>深入阅读 · 展开原有中文整理</summary><p class="advanced-note">以下保留原有长文，包含较多技术术语，尚未逐段核验。</p>' + body + '</details>') +
+    (a.brief?'':'<details open class="advanced-reading"><summary>深入阅读 · 中文整理</summary><p class="advanced-note">以下保留原有长文，包含较多技术术语，尚未逐段核验。</p>' + body + '</details>') +
     reportsHtml({...a,event:edition===activeEdition?undefined:edition.groups.find(group=>group.reports.some(item=>item.id===a.id))},escD) + '<div class="detail-source"><h3>原文出处</h3>' +
     '<p>来源：' + escD(d.sourceLabel || a.source) + (d.published ? ' · 发布于 ' + escD(d.published) : '') + '</p>' +
     '<p>' + official + '</p><p class="source-url">' + original + '</p>' +
     (d.translatedAt ? '<p>中文整理于 ' + escD(d.translatedAt) + '，尚未逐段核验。</p>' : '') +
-    '<p>本页为中文整理，不代表发布方中文全文；具体信息以来源原文为准。</p>' +
+    '<p>原站无法打开时，可继续阅读上方中文整理。内容以发布方为准。</p>' +
     '<a class="back" href="index.html">← 返回本周资讯</a></div>'
 
   $d('#article-head').hidden = false
