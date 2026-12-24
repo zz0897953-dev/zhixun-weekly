@@ -29,7 +29,7 @@ function blockHtml(b) {
   }
 }
 
-function init(id,edition) {
+function init(id,edition,originalFirst=false) {
 
   if (typeof issue === 'undefined' || !Array.isArray(issue.items)) {
     return fail('内容暂时无法显示', '资讯列表未能加载，请稍后重试或返回首页。')
@@ -75,6 +75,31 @@ function init(id,edition) {
     '<p>原站无法打开时，可继续阅读上方中文整理。内容以发布方为准。</p>' +
     '<a class="back" href="index.html">← 返回本周资讯</a></div>'
 
+  const bodyEl=$d('#article-body')
+  if(a.reprint){
+    const r=a.reprint
+    const original=document.createElement('section')
+    original.className='syndicated'
+    original.lang='en'
+    original.innerHTML='<h2>'+escD(r.title)+'</h2><p><em>'+escD(r.subtitle)+'</em></p><p>'+escD(r.author)+' · <a href="'+escD(a.url)+'" target="_blank" rel="noopener noreferrer">MIT News</a></p>'+
+     r.paragraphs.map(t=>'<p>'+escD(t)+'</p>').join('')+'<p>Reprinted with permission of <a href="https://news.mit.edu/" target="_blank" rel="noopener noreferrer">MIT News</a></p>'
+    const chinese=document.createElement('div')
+    while(bodyEl.firstChild)chinese.append(bodyEl.firstChild)
+    const tabs=document.createElement('div')
+    tabs.className='text-switch'
+    tabs.innerHTML='<button>中文整理</button><button>查看原文 · 站内</button>'
+    const toggle=raw=>{
+      original.hidden=!raw;chinese.hidden=raw
+      tabs.firstChild.setAttribute('aria-pressed',String(!raw))
+      tabs.lastChild.setAttribute('aria-pressed',String(raw))
+      $d('.detail-disclaimer').textContent=raw?'英文原文由 MIT News 订阅源提供，站内可读。':'AI 辅助整理，未经逐段核验。'
+      $d('#article-original').hidden=raw
+    }
+    tabs.firstChild.onclick=()=>toggle(false)
+    tabs.lastChild.onclick=()=>toggle(true)
+    bodyEl.append(tabs,original,chinese)
+    toggle(originalFirst)
+  }else $d('#article-original').hidden=false
   $d('#article-head').hidden = false
   $d('#article-body').hidden = false
 }
@@ -97,7 +122,7 @@ if(document.querySelector('#reader')){
   if(!edition||full.open)return
   scope=full
   $d('#article-error').hidden=true
-  init(state.id,edition)
+  init(state.id,edition,state.originalFirst)
   $d('#fullback').textContent=state.fromDetail?'← 返回详情':'← 返回列表'
   const back=full.querySelector('.detail-source .back')
   if(back)back.textContent=$d('#fullback').textContent
@@ -121,7 +146,7 @@ if(document.querySelector('#reader')){
   e.preventDefault()
   if(full.open)return
   opener=a
-  const story={id,edition,fromDetail:!!a.closest('#reader')}
+  const story={id,edition,originalFirst:params.get('original')==='1',fromDetail:!!a.closest('#reader')}
   history.pushState({...history.state,fullStory:story},'',location.href)
   display(story)
  })
@@ -140,7 +165,7 @@ if(document.querySelector('#reader')){
  return
 }
 navHighlight()
-init(new URLSearchParams(location.search).get('id'),activeEdition)
+init(new URLSearchParams(location.search).get('id'),activeEdition,new URLSearchParams(location.search).get('original')==='1')
 
 if(activeEdition){
  document.querySelectorAll('a[href="index.html"]').forEach(a=>{a.href='index.html?'+new URLSearchParams({edition:activeEdition.id,...(demoMode?{demo:'1'}:{})});if(a.classList.contains('detail-back')||a.classList.contains('back'))a.textContent='← 返回这一期'})

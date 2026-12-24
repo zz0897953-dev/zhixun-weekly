@@ -23,6 +23,12 @@ const icon=id=>'<svg class="icon"><use href="#'+id+'"/></svg>'
 const md=s=>s.slice(5,10).replace('-','.')
 const info=a=>'<div class="meta"><span class="tag t'+cats.indexOf(a.category)+'">'+esc(a.category)+'</span><span>'+esc(a.source)+'</span><i></i><time>'+esc(a.date.slice(0,10))+'</time></div>'
 const link=a=>a.legacyMissing?(/^https:\/\/(blog\.google|huggingface\.co)\//.test(a.url||'')?'<a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">查看收藏原文</a>':'<span>旧版收藏暂缺站内正文</span>'):'<a href="'+editionHref(a.id,a.editionId||activeEdition.id,demoMode)+'">阅读全文</a>'
+function originalLink(a,external=false){
+ const edition=a.editionId||activeEdition.id
+ const source=weeklyLibrary.editions.find(e=>e.id===edition)?.articles.find(x=>x.id===a.id)
+ if(source?.reprint)return '<a class="within source-local" href="'+editionHref(a.id,edition)+'&amp;original=1">查看原文 · 站内</a>'
+ return external?'<a href="'+esc(a.url)+'" target="_blank" rel="noopener">原文（外部网站）↗</a>':''
+}
 const enrich=a=>{const g=a.beginner||beginnerGuides[a.id];return g?{...a,title:g.title,summary:g.summary,level:g.level,previousTitle:a.title}:a}
 const readingLevel=a=>(a.level?'<span class="reading-level">'+esc(a.level)+'</span>':'')+(a.review?.status==='needs_review'?'<span class="review-badge">自动复核待核对 · 仅供预览</span>':'')
 const saveKey=a=>(a.editionId||activeEdition.id)+'/'+a.id
@@ -83,7 +89,7 @@ function render(){
  $('#count').textContent=rows.length+' 条资讯　/　'+new Set(rows.map(a=>a.source)).size+' 个来源'
  $('#order span').textContent=latest?'最新发布':'精选优先'
  $('#order').setAttribute('aria-label',latest?'切换为精选优先':'切换为最新发布')
- $('#list').innerHTML=rows.map((a,index)=>'<article class="'+(a.id===issue.items[0]?.id?'lead':'')+'">'+'<div class="article-index" aria-hidden="true">'+String(index+1).padStart(2,'0')+'</div>'+'<div class="copy">'+info(a)+readingLevel(a)+'<h3><button data-open="'+saveKey(a)+'">'+esc(a.title)+'</button></h3><p>'+esc(a.summary)+'</p><div class="tail"><button data-open="'+saveKey(a)+'">查看详情 ↗</button>'+link(a)+'</div>'+reportsHtml(a,esc)+'</div><button class="mark" aria-label="'+(favorites[saveKey(a)]?'取消收藏':'收藏文章')+'" aria-pressed="'+!!favorites[saveKey(a)]+'" data-save="'+saveKey(a)+'">'+icon('save')+'</button></article>').join('')||'<div id="empty">'+(only&&!Object.keys(favorites).length?'还没有收藏，点击文章的书签即可保存在本机。':'暂无匹配资讯，请调整关键词或分类。')+'<br><button id="clear">查看全部资讯</button></div>'
+ $('#list').innerHTML=rows.map((a,index)=>'<article class="'+(a.id===issue.items[0]?.id?'lead':'')+'">'+'<div class="article-index" aria-hidden="true">'+String(index+1).padStart(2,'0')+'</div>'+'<div class="copy">'+info(a)+readingLevel(a)+'<h3><button data-open="'+saveKey(a)+'">'+esc(a.title)+'</button></h3><p>'+esc(a.summary)+'</p><div class="tail"><button data-open="'+saveKey(a)+'">查看详情 ↗</button>'+link(a)+originalLink(a)+'</div>'+reportsHtml(a,esc)+'</div><button class="mark" aria-label="'+(favorites[saveKey(a)]?'取消收藏':'收藏文章')+'" aria-pressed="'+!!favorites[saveKey(a)]+'" data-save="'+saveKey(a)+'">'+icon('save')+'</button></article>').join('')||'<div id="empty">'+(only&&!Object.keys(favorites).length?'还没有收藏，点击文章的书签即可保存在本机。':'暂无匹配资讯，请调整关键词或分类。')+'<br><button id="clear">查看全部资讯</button></div>'
  if(isLatest&&!only&&!demoMode)$('#list').querySelectorAll('article').forEach((row,i)=>{
   const n=rankMap.get(rows[i].id)
   if(n){row.dataset.rank=n;row.querySelector('.tag').dataset.pick='TOP '+number(n)+'　'}
@@ -113,7 +119,7 @@ function readPaper(a,button,push=true){
  const arm=a.id==='b0322f4778df'
  const title=button.id==='home'?a.title:heading.innerText.replaceAll('\n','')
  const body=arm?'<h2>先在电脑里练习</h2><p>抓笔要控制夹爪的位置、角度和松开的时机。团队先用 MuJoCo 模拟器训练 Ash-Droid，让它在虚拟环境里练习操作，再把学到的动作交给真实设备。</p><h2>再到真实桌面上操作</h2><p>演示中，SO-101 机械臂拿起一支笔放进杯子，也能递送零食。负责运行模型的是一块配备 8 GB 内存的 Jetson Orin Nano Super 计算板。</p><h2>这项演示说明了什么？</h2><p>模拟训练学到的动作可以用在真实设备上。换一种笔、挪动杯子后还能否稳定完成，仍要看更多测试。</p>':a.beginner?beginnerSections(a.beginner):'<p>'+esc(a.summary)+'</p>'
- reader.innerHTML='<div class="readerbar"><button id="back">←　返回周报</button><b>智讯周报</b><a href="'+editionHref(a.id,a.editionId||activeEdition.id)+'">阅读全文</a></div><div class="paper"><div class="paperhead '+(arm?'arm':'')+'"><div><small>'+esc(a.source)+'　 /　'+esc(a.date.slice(0,10))+'</small><h1 id="paperTitle">'+esc(title)+'</h1></div>'+(arm?'<div class="photo"><img width="1672" height="941" src="arm.png" alt="机械臂抓笔"><small>AI 示意图</small></div>':'')+'</div><div class="prose">'+body+reportsHtml(a,esc)+'<hr><a class="within" href="'+editionHref(a.id,a.editionId||activeEdition.id)+'">站内阅读中文稿 →</a>　<a href="'+esc(a.url)+'" target="_blank" rel="noopener">原文（外部网站）↗</a><p class="note">AI 辅助整理，未经人工逐段核验，请以原文为准。</p></div></div>'
+ reader.innerHTML='<div class="readerbar"><button id="back">←　返回周报</button><b>智讯周报</b><a href="'+editionHref(a.id,a.editionId||activeEdition.id)+'">阅读全文</a></div><div class="paper"><div class="paperhead '+(arm?'arm':'')+'"><div><small>'+esc(a.source)+'　 /　'+esc(a.date.slice(0,10))+'</small><h1 id="paperTitle">'+esc(title)+'</h1></div>'+(arm?'<div class="photo"><img width="1672" height="941" src="arm.png" alt="机械臂抓笔"><small>AI 示意图</small></div>':'')+'</div><div class="prose">'+body+reportsHtml(a,esc)+'<hr><a class="within" href="'+editionHref(a.id,a.editionId||activeEdition.id)+'">站内阅读中文稿 →</a>　'+originalLink(a,true)+'<p class="note">AI 辅助整理，未经人工逐段核验，请以原文为准。</p></div></div>'
  $('#back').onclick=()=>{if(!closing)history.back()}
  if(push)history.pushState({paper:a.id,story:button.dataset.story,key:saveKey(a),y:scrollY},'',location.href)
  reader.showModal()
