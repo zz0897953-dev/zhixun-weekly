@@ -21,7 +21,7 @@ try{
 }catch{}
 const icon=id=>'<svg class="icon"><use href="#'+id+'"/></svg>'
 const md=s=>s.slice(5,10).replace('-','.')
-const info=a=>'<div class="meta"><span class="tag t'+cats.indexOf(a.category)+'">'+esc(a.category)+'</span>'+esc(a.source)+'<i></i>'+esc(a.date.slice(0,10))+'</div>'
+const info=a=>'<div class="meta"><span class="tag t'+cats.indexOf(a.category)+'">'+esc(a.category)+'</span><span>'+esc(a.source)+'</span><i></i><time>'+esc(a.date.slice(0,10))+'</time></div>'
 const link=a=>a.legacyMissing?(/^https:\/\/(blog\.google|huggingface\.co)\//.test(a.url||'')?'<a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">查看收藏原文</a>':'<span>旧版收藏暂缺站内正文</span>'):'<a href="'+editionHref(a.id,a.editionId||activeEdition.id,demoMode)+'">阅读全文</a>'
 const enrich=a=>{const g=a.beginner||beginnerGuides[a.id];return g?{...a,title:g.title,summary:g.summary,level:g.level,previousTitle:a.title}:a}
 const readingLevel=a=>(a.level?'<span class="reading-level">'+esc(a.level)+'</span>':'')+(a.review?.status==='needs_review'?'<span class="review-badge">自动复核待核对 · 仅供预览</span>':'')
@@ -36,17 +36,88 @@ if($('#coverage'))$('#coverage').textContent=activeEdition.generation?.sourceHea
 function render(){
  selector.hidden=only
  const q=$('input').value.trim().toLowerCase()
+ $('.feature').hidden=only||!!q||activeEdition.id!=='2026-W52'||demoMode
  const savedRows=only?data():{}
  const rows=(only?Object.keys(favorites).map(k=>enrich(savedRows[k])):issue.items.map(enrich)).filter(a=>(only||!selector.value||a.source===selector.value)&&(cat==='全部'||cat===a.category)&&[a.title,a.summary,a.original,a.previousTitle||'',a.term,a.source,a.category].join(' ').toLowerCase().includes(q))
+ if(!only&&!latest&&activeEdition.id==='2026-W52'){
+  const front=['3681d10be001','b8d15c129b89','59a3bc9939b0']
+  const rank=a=>front.includes(a.id)?front.indexOf(a.id):3
+  rows.sort((a,b)=>rank(a)-rank(b))
+ }
  if(latest)rows.sort((a,b)=>b.date.localeCompare(a.date))
  $('#tabs').innerHTML=cats.map(c=>'<button aria-pressed="'+(c===cat)+'" class="'+(c===cat?'on':'')+'">'+c+'</button>').join('')
  $('#home').classList.toggle('on',!only);$('#saved').classList.toggle('on',only)
- $('#heading').textContent=only?'我的收藏':q?'搜索结果':cat==='全部'?(activeEdition.id===weeklyLibrary.currentEdition?'本周精选':'当期精选'):cat
- $('#count').textContent=rows.length+' 条资讯'
+ $('#heading').textContent=only?'我的收藏':q?'搜索结果':'本期资讯'
+ $('#count').textContent=rows.length+' 条资讯　/　'+new Set(rows.map(a=>a.source)).size+' 个来源'
  $('#order span').textContent=latest?'最新发布':'精选优先'
  $('#order').setAttribute('aria-label',latest?'切换为精选优先':'切换为最新发布')
- $('#list').innerHTML=rows.map((a,index)=>'<article class="'+(a.id===issue.items[0]?.id?'lead':'')+'">'+'<div class="article-index" aria-hidden="true">'+String(index+1).padStart(2,'0')+'</div>'+'<div class="copy">'+info(a)+readingLevel(a)+'<h3><button data-open="'+saveKey(a)+'">'+esc(a.title)+'</button></h3><p>'+esc(a.summary)+'</p><div class="tail"><span>阅读详情</span>'+link(a)+'</div>'+reportsHtml(a,esc)+'</div><button class="mark" aria-label="'+(favorites[saveKey(a)]?'取消收藏':'收藏文章')+'" aria-pressed="'+!!favorites[saveKey(a)]+'" data-save="'+saveKey(a)+'">'+icon('save')+'</button></article>').join('')||'<div id="empty">'+(only&&!Object.keys(favorites).length?'还没有收藏，点击文章的书签即可保存在本机。':'暂无匹配资讯，请调整关键词或分类。')+'<br><button id="clear">查看全部资讯</button></div>'
+ $('#list').innerHTML=rows.map((a,index)=>'<article class="'+(a.id===issue.items[0]?.id?'lead':'')+'">'+'<div class="article-index" aria-hidden="true">'+String(index+1).padStart(2,'0')+'</div>'+'<div class="copy">'+info(a)+readingLevel(a)+'<h3><button data-open="'+saveKey(a)+'">'+esc(a.title)+'</button></h3><p>'+esc(a.summary)+'</p><div class="tail"><button data-open="'+saveKey(a)+'">查看详情 ↗</button>'+link(a)+'</div>'+reportsHtml(a,esc)+'</div><button class="mark" aria-label="'+(favorites[saveKey(a)]?'取消收藏':'收藏文章')+'" aria-pressed="'+!!favorites[saveKey(a)]+'" data-save="'+saveKey(a)+'">'+icon('save')+'</button></article>').join('')||'<div id="empty">'+(only&&!Object.keys(favorites).length?'还没有收藏，点击文章的书签即可保存在本机。':'暂无匹配资讯，请调整关键词或分类。')+'<br><button id="clear">查看全部资讯</button></div>'
 }
+const reader=$('#reader')
+let current,closing=false
+const reduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches
+const ease='cubic-bezier(.22,.75,.22,1)'
+function movePhoto(c,back){
+ const img=reader.querySelector('.photo img')
+ if(!c.pic||!img||reader.scrollTop>90)return
+ const from=c.pic.getBoundingClientRect(),to=img.getBoundingClientRect()
+ if(!to.width||!from.width||from.bottom<0)return
+ const dx=from.left-to.left,dy=from.top-to.top
+ const frames=[{transform:'translate('+dx+'px,'+dy+'px) scale('+from.width/to.width+')'},{transform:'none'}]
+ img.animate(back?frames.reverse():frames,{duration:back?265:360,easing:ease,fill:'backwards'})
+}
+function reveal(el,pixels,duration){
+ el.animate([{opacity:0,transform:'translateY('+pixels+'px)'},{opacity:1,transform:'none'}],{duration,easing:ease})
+}
+function readPaper(a,button,push=true){
+ if(!a||reader.open)return
+ const hero=button.classList.contains('read')
+ const heading=hero?$('.story h1'):button.querySelector('strong')||button
+ const c=current={a,button,heading,pic:hero?$('figure img'):null}
+ const arm=a.id==='b0322f4778df'
+ const title=button.id==='home'?a.title:heading.innerText.replaceAll('\n','')
+ const body=arm?'<h2>先在电脑里练习</h2><p>抓笔要控制夹爪的位置、角度和松开的时机。团队先用 MuJoCo 模拟器训练 Ash-Droid，让它在虚拟环境里练习操作，再把学到的动作交给真实设备。</p><h2>再到真实桌面上操作</h2><p>演示中，SO-101 机械臂拿起一支笔放进杯子，也能递送零食。负责运行模型的是一块配备 8 GB 内存的 Jetson Orin Nano Super 计算板。</p><h2>这项演示说明了什么？</h2><p>模拟训练学到的动作可以用在真实设备上。换一种笔、挪动杯子后还能否稳定完成，仍要看更多测试。</p>':a.beginner?beginnerSections(a.beginner):'<p>'+esc(a.summary)+'</p>'
+ reader.innerHTML='<div class="readerbar"><button id="back">←　返回周报</button><b>智讯周报</b><a href="'+editionHref(a.id,a.editionId||activeEdition.id)+'">阅读全文 ↗</a></div><div class="paper"><div class="paperhead '+(arm?'arm':'')+'"><div><small>'+esc(a.source)+'　 /　'+esc(a.date.slice(0,10))+'</small><h1 id="paperTitle">'+esc(title)+'</h1></div>'+(arm?'<div class="photo"><img width="1672" height="941" src="arm.png" alt="机械臂抓笔"><small>AI 示意图</small></div>':'')+'</div><div class="prose">'+body+reportsHtml(a,esc)+'<hr><a href="'+esc(a.url)+'" target="_blank" rel="noopener">查看来源原文 ↗</a><p class="note">AI 辅助整理，未经人工逐段核验，请以原文为准。</p></div></div>'
+ $('#back').onclick=()=>{if(!closing)history.back()}
+ if(push)history.pushState({paper:a.id,story:button.dataset.story,key:saveKey(a),y:scrollY},'',location.href)
+ reader.showModal()
+ reader.scrollTop=0
+ if(reduced())return
+ reader.animate([{opacity:0},{opacity:1}],{duration:180,easing:'ease-out'})
+ movePhoto(c,false)
+ reveal($('#paperTitle'),14,300)
+ reveal($('.prose'),22,360)
+}
+async function closePaper(){
+ const c=current
+ if(!reader.open||closing)return
+ closing=true
+ reader.getAnimations({subtree:true}).forEach(a=>a.cancel())
+ if(!reduced()){
+  movePhoto(c,true)
+  const exit=reader.animate([{opacity:1},{opacity:0}],{duration:245,easing:'cubic-bezier(.42,0,.7,1)'})
+  await exit.finished.catch(()=>{})
+ }
+ reader.close()
+ c.button.focus({preventScroll:true})
+ closing=false
+}
+reader.oncancel=e=>{e.preventDefault();if(!closing)history.back()}
+function restorePaper(state){
+ if(!state?.paper||reader.open)return
+ const btn=state.story?Array.from(document.querySelectorAll('[data-story]')).find(b=>b.dataset.story===state.story):Array.from(document.querySelectorAll('#list h3 button')).find(b=>b.dataset.open===state.key)
+ const a=data()[state.key||activeEdition.id+'/'+state.paper]
+ if(!a)return
+ if(Number.isFinite(state.y))scrollTo(0,state.y)
+ readPaper(a,btn||$('#home'),false)
+}
+window.addEventListener('pageshow',()=>restorePaper(history.state))
+window.addEventListener('popstate',e=>{
+ if(!e.state?.paper)closePaper()
+ else if(closing)setTimeout(()=>restorePaper(history.state),270);else restorePaper(e.state)
+})
+document.querySelectorAll('[data-story]').forEach(b=>b.onclick=()=>readPaper(issue.items.find(a=>a.id===b.dataset.story),b))
+
 const modal=$('dialog')
 function show(a){
  const g=a?(a.beginner||beginnerGuides[a.id]):null
@@ -67,7 +138,7 @@ $('input').oninput=render
 $('#list').onclick=e=>{
  const b=e.target.closest('button');if(!b)return
  if(b.id==='clear')return reset(false)
- if(b.dataset.open)return show(data()[b.dataset.open])
+ if(b.dataset.open)return readPaper(data()[b.dataset.open],b.closest("article").querySelector("h3 button"))
  const id=b.dataset.save
  if(favorites[id])delete favorites[id];else favorites[id]=data()[id]
  try{localStorage.setItem('zx.saved.v2',JSON.stringify(favorites))}catch{alert('浏览器未允许保存，收藏仅本次有效。')}
@@ -85,7 +156,7 @@ render()
 if(params.get('view')==='about')show()
 
 
-$('#edition-title').textContent=activeEdition.title
+$('.edition-toolbar').hidden=activeEdition.id==='2026-W52';$('#edition-title').textContent=activeEdition.title
 if(activeEdition.generation?.windowStart){
  const rangeNote=document.createElement('small')
  const fmt=value=>value.slice(5,16).replace('T',' ')
@@ -100,3 +171,5 @@ $('#demo-link').textContent=demoMode?'退出合并演示':'试试看重复条目
 if(demoMode){$('#demo-notice').hidden=false;$('#demo-notice').textContent='演示模式 · 额外加入一条首篇文章的重复链接，内容和来源不变。它已并入第一条事件，不会作为新报道发布。展开第一条下方的“已合并”即可查看。'}
 
 }
+
+
