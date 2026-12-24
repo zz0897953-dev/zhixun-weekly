@@ -2,7 +2,7 @@
 const libraryParams = new URLSearchParams(location.search)
 const requestedEdition = libraryParams.get('edition') || weeklyLibrary.currentEdition
 const activeEdition = weeklyLibrary.editions.find(e => e.id === requestedEdition)
-const demoMode = libraryParams.get('demo') === '1' && !!activeEdition
+const demoMode = libraryParams.get('demo') === '1' && !!activeEdition?.demoGroups
 const activeGroups = activeEdition ? structuredClone(demoMode ? activeEdition.demoGroups : activeEdition.groups) : []
 const issue = {updated: activeEdition?.updated || '', items: activeGroups.map(g => ({...g.reports[0], editionId: activeEdition.id, event: g}))}
 const beginnerGuides = Object.fromEntries((activeEdition?.articles || []).map(a => [a.id, a.beginner]))
