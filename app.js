@@ -76,7 +76,7 @@ function render(){
  $('#resetPicks').hidden=!picksOnly
  $('.feature').hidden=picksOnly||only||!!q||activeEdition.id!=='2026-W52'||demoMode
  const savedRows=only?data():{}
- const rows=(only?Object.keys(favorites).map(k=>enrich(savedRows[k])):issue.items.map(enrich)).filter(a=>(!picksOnly||rankMap.has(a.id))&&(only||!selector.value||a.source===selector.value)&&(cat==='全部'||cat===a.category)&&[a.title,a.summary,a.original,a.previousTitle||'',a.term,a.source,a.category].join(' ').toLowerCase().includes(q))
+ const rows=(only?Object.keys(favorites).map(k=>enrich(savedRows[k])):issue.items.map(enrich)).filter(a=>(!picksOnly||rankMap.has(a.id))&&(only||!selector.value||a.source===selector.value)&&(cat==='全部'||cat===a.category)&&[a.title,a.summary,a.original,a.previousTitle||'',a.term,a.source,a.category,a.beginner?.one||'',...(a.beginner?.changes||[])].join(' ').toLowerCase().includes(q))
  if(!only&&!latest&&activeEdition.id==='2026-W52'){
   const front=leadItems.map(a=>a.id)
   const rank=a=>front.includes(a.id)?front.indexOf(a.id):3
@@ -118,7 +118,7 @@ function readPaper(a,button,push=true){
  const c=current={a,button,heading,pic:hero?$('figure img'):null}
  const arm=a.id==='b0322f4778df'
  const title=button.id==='home'?a.title:heading.innerText.replaceAll('\n','')
- const body=arm?'<h2>先在电脑里练习</h2><p>抓笔要控制夹爪的位置、角度和松开的时机。团队先用 MuJoCo 模拟器训练 Ash-Droid，让它在虚拟环境里练习操作，再把学到的动作交给真实设备。</p><h2>再到真实桌面上操作</h2><p>演示中，SO-101 机械臂拿起一支笔放进杯子，也能递送零食。负责运行模型的是一块配备 8 GB 内存的 Jetson Orin Nano Super 计算板。</p><h2>这项演示说明了什么？</h2><p>模拟训练学到的动作可以用在真实设备上。换一种笔、挪动杯子后还能否稳定完成，仍要看更多测试。</p>':a.beginner?beginnerSections(a.beginner):'<p>'+esc(a.summary)+'</p>'
+ const body=a.beginner?beginnerSections(a.beginner):'<p>'+esc(a.summary)+'</p>'
  reader.innerHTML='<div class="readerbar"><button id="back">←　返回周报</button><b>智讯周报</b><a href="'+editionHref(a.id,a.editionId||activeEdition.id)+'">阅读全文</a></div><div class="paper"><div class="paperhead '+(arm?'arm':'')+'"><div><small>'+esc(a.source)+'　 /　'+esc(a.date.slice(0,10))+'</small><h1 id="paperTitle">'+esc(title)+'</h1></div>'+(arm?'<div class="photo"><img width="1672" height="941" src="arm.png" alt="机械臂抓笔"><small>AI 示意图</small></div>':'')+'</div><div class="prose">'+body+reportsHtml(a,esc)+'<hr><a class="within" href="'+editionHref(a.id,a.editionId||activeEdition.id)+'">站内阅读中文稿 →</a>　'+originalLink(a,true)+'<p class="note">AI 辅助整理，未经人工逐段核验，请以原文为准。</p></div></div>'
  $('#back').onclick=()=>{if(!closing)history.back()}
  if(push)history.pushState({paper:a.id,story:button.dataset.story,key:saveKey(a),y:scrollY},'',location.href)

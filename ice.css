@@ -164,3 +164,8 @@ html{scrollbar-gutter:stable}
 .syndicated p,#fullread .syndicated p{font:18px/1.75 Georgia,serif;margin:1.1em 0}
 .syndicated h2,#fullread .syndicated h2{font:700 26px/1.3 Georgia,serif}
 .tail{flex-wrap:wrap;row-gap:6px}.tail .source-local{color:#963e17}
+
+.expanded-note h2,.prose .beginner-one h2,#fullread .expanded-note h2{margin:0 0 12px;font-size:20px}
+.prose .expanded-note p,.prose .beginner-one p,#fullread .expanded-note p,#fullread .beginner-one p{margin:0;line-height:1.95;font-size:17px;overflow-wrap:anywhere}
+.prose .expanded-note,#fullread .expanded-note{padding:20px 22px;margin-top:20px}
+@media(max-width:600px){.prose .expanded-note,#fullread .expanded-note{padding:16px}.prose .expanded-note p,.prose .beginner-one p,#fullread .expanded-note p,#fullread .beginner-one p{font-size:16px;line-height:1.82}}

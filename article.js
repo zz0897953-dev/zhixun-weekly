@@ -52,7 +52,7 @@ function init(id,edition,originalFirst=false) {
   }
 
   const g=a.beginner
-  $d('.detail-disclaimer').textContent=(a.brief?'站内快讯 · 仅含要点':'站内中文整理 · 已展开详细内容')+'。AI 辅助整理，未经逐段核验。'
+  $d('.detail-disclaimer').textContent=(g?.extended?'站内解读 · 摘要与细节':a.brief?'站内快讯 · 仅含要点':'站内中文整理 · 已展开详细内容')+'。AI 辅助整理，未经逐段核验。'
   if(scope===document)document.title = (g ? g.title : a.title) + ' · 智讯周报'
   $d('#article-meta').innerHTML =
     '<span class="tag t' + catsOf(a) + '">' + escD(a.category) + '</span>' + escD(a.source) +
