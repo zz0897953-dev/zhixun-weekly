@@ -39,17 +39,29 @@ for(const name of sources)selector.add(new Option(name,name))
 selector.onchange=()=>render()
 $('.sources').textContent=(issue.items.length-issue.items.filter(a=>a.brief).length)+' 篇长文 · '+issue.items.filter(a=>a.brief).length+' 条快讯'
 if($('#coverage'))$('#coverage').textContent=activeEdition.generation?.sourceHealth && Object.values(activeEdition.generation.sourceHealth).some(x=>x.status==='failed')?'部分来源暂时无法获取。':''
+const cover=window.issueCover?.edition===activeEdition.id?window.issueCover:{}
+const leadItems=[...new Set([...(cover.ids||[]),...issue.items.map(a=>a.id)])].map(id=>issue.items.find(a=>a.id===id)).filter(Boolean).slice(0,7)
+const head=leadItems[0]
 const isLatest=activeEdition.id===weeklyLibrary.currentEdition
-const pickCopy={
- 'b0322f4778df':['机器人','在模拟器里训练，让机械臂学会抓笔'],
- 'b9e09e746230':['通信','手机通话实时翻译，双方都不用另装应用'],
- '3681d10be001':['科研','科学家把 AI 省下的时间用在了哪里？'],
- '1e8315f87eba':['创作','在浏览器里直接生成和编辑图片'],
- '59a3bc9939b0':['交互','GPT-Live-1.2 能边看视频边和你对话'],
- 'b1fba7af952d':['技术','压缩训练记录，降低模型微调的内存占用'],
- '062ab09e0119':['观点','AI 参与重大决策，人怎样保持独立判断？']
+function textOnly(){
+ $('figure').hidden=true
+ $('.spread').classList.add('plain')
 }
-const leadItems=Object.keys(pickCopy).map(id=>issue.items.find(a=>a.id===id)).filter(Boolean)
+if(head&&isLatest){
+ $('.kicker span').textContent=activeEdition.title
+ $('.story h1').textContent=head.title
+ $('.story p').textContent=head.summary
+ $('.read').dataset.story=head.id
+ $('.actions a').href=editionHref(head.id,activeEdition.id)
+ $('.actions a').textContent='阅读全文 →'
+ if(cover.image&&cover.ids?.[0]===head.id){
+  $('figure img').onerror=textOnly
+  $('figure img').src=cover.image
+  $('figure').hidden=false
+ }else textOnly()
+
+}
+const pickCopy={}
 
 let picksOnly=false
 const number=n=>String(n).padStart(2,'0')
@@ -74,12 +86,12 @@ function render(){
  selector.hidden=only
  const q=$('input').value.trim().toLowerCase()
  $('#resetPicks').hidden=!picksOnly
- $('.feature').hidden=picksOnly||only||!!q||activeEdition.id!=='2026-W52'||demoMode
+ $('.feature').hidden=picksOnly||only||!!q||!isLatest||!head||demoMode
  const savedRows=only?data():{}
  const rows=(only?Object.keys(favorites).map(k=>enrich(savedRows[k])):issue.items.map(enrich)).filter(a=>(!picksOnly||rankMap.has(a.id))&&(only||!selector.value||a.source===selector.value)&&(cat==='全部'||cat===a.category)&&[a.title,a.summary,a.original,a.previousTitle||'',a.term,a.source,a.category,a.beginner?.one||'',...(a.beginner?.changes||[])].join(' ').toLowerCase().includes(q))
- if(!only&&!latest&&activeEdition.id==='2026-W52'){
-  const front=leadItems.map(a=>a.id)
-  const rank=a=>front.includes(a.id)?front.indexOf(a.id):3
+ if(!only&&!latest&&isLatest){
+  const front=leadItems.map(x=>x.id)
+  const rank=a=>front.includes(a.id)?front.indexOf(a.id):front.length
   rows.sort((a,b)=>rank(a)-rank(b))
  }
  if(latest)rows.sort((a,b)=>b.date.localeCompare(a.date))
@@ -115,11 +127,11 @@ function readPaper(a,button,push=true){
  if(!a||reader.open)return
  const hero=button.classList.contains('read')
  const heading=hero?$('.story h1'):button.querySelector('strong')||button
- const c=current={a,button,heading,pic:hero?$('figure img'):null}
- const arm=a.id==='b0322f4778df'
+ const c=current={a,button,heading,pic:hero&&!$('figure').hidden?$('figure img'):null}
+ const illustrated=!!cover.image&&head?.id===a.id&&a.editionId===activeEdition.id&&!$('figure').hidden
  const title=button.id==='home'?a.title:heading.innerText.replaceAll('\n','')
  const body=a.beginner?beginnerSections(a.beginner):'<p>'+esc(a.summary)+'</p>'
- reader.innerHTML='<div class="readerbar"><button id="back">←　返回周报</button><b>智讯周报</b><a href="'+editionHref(a.id,a.editionId||activeEdition.id)+'">阅读全文</a></div><div class="paper"><div class="paperhead '+(arm?'arm':'')+'"><div><small>'+esc(a.source)+'　 /　'+esc(a.date.slice(0,10))+'</small><h1 id="paperTitle">'+esc(title)+'</h1></div>'+(arm?'<div class="photo"><img width="1672" height="941" src="arm.png" alt="机械臂抓笔"><small>AI 示意图</small></div>':'')+'</div><div class="prose">'+body+reportsHtml(a,esc)+'<hr><a class="within" href="'+editionHref(a.id,a.editionId||activeEdition.id)+'">站内阅读中文稿 →</a>　'+originalLink(a,true)+'<p class="note">AI 辅助整理，未经人工逐段核验，请以原文为准。</p></div></div>'
+ reader.innerHTML='<div class="readerbar"><button id="back">←　返回周报</button><b>智讯周报</b><a href="'+editionHref(a.id,a.editionId||activeEdition.id)+'">阅读全文</a></div><div class="paper"><div class="paperhead '+(illustrated?'arm':'')+'"><div><small>'+esc(a.source)+'　 /　'+esc(a.date.slice(0,10))+'</small><h1 id="paperTitle">'+esc(title)+'</h1></div>'+(illustrated?'<div class="photo"><img width="1672" height="941" src="'+cover.image+'" alt="头条示意图"><small>AI 示意图</small></div>':'')+'</div><div class="prose">'+body+reportsHtml(a,esc)+'<hr><a class="within" href="'+editionHref(a.id,a.editionId||activeEdition.id)+'">站内阅读中文稿 →</a>　'+originalLink(a,true)+'<p class="note">AI 辅助整理，未经人工逐段核验，请以原文为准。</p></div></div>'
  $('#back').onclick=()=>{if(!closing)history.back()}
  if(push)history.pushState({paper:a.id,story:button.dataset.story,key:saveKey(a),y:scrollY},'',location.href)
  reader.showModal()
@@ -187,7 +199,7 @@ $('#list').onclick=e=>{
  render()
 }
 const now=new Date(issue.updated),start=new Date(+now-7*86400000+28800000).toISOString()
-$('#period').textContent=issue.updated.slice(0,4)+' / '+md(activeEdition.generation?.windowStart||start)+' — '+md(activeEdition.generation?.windowEnd||issue.updated)
+$('#period').textContent=issue.updated.slice(0,7)+' / '+md(activeEdition.generation?.windowStart||start)+' — '+md(activeEdition.generation?.windowEnd||issue.updated)
 let stale=Date.now()-now>7*86400000
 $('#time').textContent=(stale?'往期周报 · ':'更新于 ')+issue.updated.slice(0,16).replace('T',' ')
 $('#time').classList.toggle('old',stale)
@@ -198,7 +210,7 @@ render()
 if(params.get('view')==='about')show()
 
 
-$('.edition-toolbar').hidden=activeEdition.id==='2026-W52';$('#edition-title').textContent=activeEdition.title
+$('.edition-toolbar').hidden=isLatest;$('#edition-title').textContent=activeEdition.title
 if(activeEdition.generation?.windowStart){
  const rangeNote=document.createElement('small')
  const fmt=value=>value.slice(5,16).replace('T',' ')

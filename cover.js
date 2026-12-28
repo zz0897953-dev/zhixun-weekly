@@ -1,0 +1,1 @@
+window.issueCover={"edition":"2026-W53","ids":["3a8ca996351b","ffc4db7543a2","4f245f5a03b2","52890464b930","8a98dfb73bda","bcb138e27759","8ce7a5b97349"]};

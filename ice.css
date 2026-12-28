@@ -118,6 +118,17 @@ html{scrollbar-gutter:stable}
 .transfer small{display:block;font:600 clamp(15px,1.5vw,20px) Arial;color:#454c53;margin-bottom:18px}
 .transfer small:before{content:"";display:inline-block;width:9px;height:9px;margin-right:11px;background:#ed501a}
 .transfer strong{display:block;font:900 clamp(28px,4vw,54px)/1.32 Arial,"Microsoft YaHei";letter-spacing:-.045em;text-wrap:balance;overflow-wrap:anywhere}
+.story h1{font-size:clamp(30px,3.4vw,50px);line-height:1.25;overflow-wrap:anywhere;text-wrap:balance}
+.story p,.more strong,#paperTitle,.actions a{overflow-wrap:anywhere}
+.spread.plain .story{width:min(920px,100%)}
+.spread.plain .story h1{font-size:clamp(32px,4.4vw,62px)}
+.spread.plain .story p{max-width:46em}
+.spread.plain{min-height:0}
+.more button{min-width:0}
+.more small{padding-right:34px;overflow-wrap:anywhere}
+.actions{flex-wrap:wrap}
+.actions .read{flex-shrink:0}
+@media(max-width:760px){.story h1{font-size:clamp(27px,7.6vw,38px)}}
 
 #fullread{position:fixed;inset:0;width:100%;height:100dvh;max-width:none;max-height:none;border:none;border-radius:0;padding:0;margin:0;background:#f8f9fa;overflow:auto;overscroll-behavior:contain}
 #fullread::backdrop{background:transparent}
